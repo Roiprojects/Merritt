@@ -1493,9 +1493,9 @@ img {
    ========================================================================== */
 .slide-quality {
   width: 100%;
-  background-color: #05070B;
+  background-color: #000000;
   padding: 72px 4.2vw 76px 4.2vw;
-  border-top: 2px solid rgba(91, 164, 226, 0.22);
+  border-top: 2px solid #1E1E1E;
 }
 
 .quality-top-heading {
@@ -1526,8 +1526,8 @@ img {
 }
 
 .slide-quality .quality-policy-box {
-  background-color: #0C121D;
-  border: 1px solid rgba(91, 164, 226, 0.25);
+  background-color: #0A0A0A;
+  border: 1px solid #262626;
 }
 
 .quality-policy-label {
@@ -1539,7 +1539,7 @@ img {
 }
 
 .slide-quality .quality-policy-label {
-  color: #4B8DF8;
+  color: #1C5BBE;
 }
 
 .quality-policy-text {
@@ -1626,7 +1626,7 @@ img {
 .certifications-heading {
   font-size: clamp(22px, 2vw, 28px);
   font-weight: 800;
-  color: #4B8DF8;
+  color: #1C5BBE;
   letter-spacing: 0.02em;
   margin-bottom: 20px;
   text-align: center;
