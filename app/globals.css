@@ -1286,8 +1286,8 @@ img {
 }
 
 .exclusive-focus-icon {
-  width: 68px;
-  height: 68px;
+  width: 88px;
+  height: 88px;
   object-fit: contain;
   margin-bottom: 14px;
   transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
