@@ -1242,7 +1242,7 @@ img {
 .leadership-title {
   font-size: clamp(30px, 3vw, 42px);
   font-weight: 800;
-  color: var(--text-heading-navy);
+  color: #1C5BBE;
   margin-bottom: 8px;
 }
 
