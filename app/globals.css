@@ -990,7 +990,7 @@ img {
   max-width: 740px;
   pointer-events: none;
   z-index: 1;
-  opacity: 0.78;
+  opacity: 0.85;
 }
 
 .outcomes-metrics-layout {
@@ -1010,24 +1010,17 @@ img {
 }
 
 .outcome-stat-block {
-  background: rgba(255, 255, 255, 0.34);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-  border: 1.5px solid rgba(208, 224, 241, 0.6);
-  border-radius: 14px;
-  padding: 26px 28px;
+  background: transparent;
+  border: none;
+  padding: 18px 12px;
   display: flex;
   flex-direction: column;
   justify-content: center;
-  box-shadow: 0 8px 24px rgba(18, 42, 75, 0.04);
-  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease, background-color 0.25s ease;
+  transition: transform 0.25s ease;
 }
 
 .outcome-stat-block:hover {
   transform: translateY(-4px);
-  background: rgba(255, 255, 255, 0.48);
-  box-shadow: 0 12px 28px rgba(1, 69, 238, 0.09);
-  border-color: rgba(22, 91, 190, 0.4);
 }
 
 .outcome-big-num {
