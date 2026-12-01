@@ -988,10 +988,10 @@ img {
 .outcomes-title {
   position: relative;
   z-index: 2;
-  font-family: 'Playfair Display', Georgia, serif;
+  font-family: 'Space Grotesk', var(--font-heading);
   font-size: clamp(32px, 3.2vw, 44px);
   font-weight: 700;
-  letter-spacing: 0.01em;
+  letter-spacing: -0.015em;
   color: var(--text-white);
   margin-bottom: 12px;
 }
