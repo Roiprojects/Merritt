@@ -729,8 +729,8 @@ img {
 }
 
 .solution-pill:hover .pill-number {
-  color: var(--blue-sky-stat);
-  border-right-color: rgba(255, 255, 255, 0.28);
+  color: var(--text-white);
+  border-right-color: rgba(255, 255, 255, 0.45);
 }
 
 .pill-label {
