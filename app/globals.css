@@ -625,6 +625,37 @@ img {
   overflow: hidden;
 }
 
+/* Very subtle dark-blue architectural dot grid */
+.slide-solutions::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(rgba(7, 29, 67, 0.075) 1px, transparent 1px);
+  background-size: 28px 28px;
+  mask-image: radial-gradient(ellipse 85% 75% at 75% 45%, #000 10%, transparent 80%);
+  -webkit-mask-image: radial-gradient(ellipse 85% 75% at 75% 45%, #000 10%, transparent 80%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* Very subtle dark-blue ambient corner & geometric glow */
+.slide-solutions::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(circle at 92% 16%, rgba(7, 29, 67, 0.06) 0%, rgba(18, 42, 75, 0.028) 32%, transparent 60%),
+    radial-gradient(circle at 8% 88%, rgba(7, 29, 67, 0.045) 0%, transparent 50%),
+    linear-gradient(125deg, transparent 62%, rgba(7, 29, 67, 0.025) 62.2%, rgba(7, 29, 67, 0.025) 74%, transparent 74.2%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.slide-solutions > * {
+  position: relative;
+  z-index: 1;
+}
+
 .slide-solutions .section-eyebrow,
 .slide-solutions .section-main-title,
 .slide-solutions .pill-number,
