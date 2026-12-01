@@ -1323,7 +1323,7 @@ img {
   transform: scale(1.03);
 }
 
-/* Center Column: 2x2 Classy Tonal Color Blocks (>4750, >200, 8, >100) */
+/* Center Column: 2x2 Classy Tonal Color Blocks (>4750, >200, 8, >100) with Smooth 3D Hover */
 .leadership-center-col {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -1333,6 +1333,7 @@ img {
   align-items: stretch;
   position: relative;
   z-index: 2;
+  perspective: 1100px;
 }
 
 .lead-stat-card {
@@ -1344,7 +1345,35 @@ img {
   display: flex;
   flex-direction: column;
   justify-content: center;
+  transform-style: preserve-3d;
   box-shadow: 0 10px 26px rgba(18, 42, 75, 0.05);
+  transition:
+    transform 0.38s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.38s ease,
+    border-color 0.38s ease;
+}
+
+.lead-stat-num,
+.lead-stat-label {
+  transition: transform 0.38s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.leadership-center-col .lead-stat-card:hover {
+  transform: perspective(1000px) rotateX(4deg) rotateY(-5deg) translateY(-8px) scale(1.02);
+  border-color: rgba(22, 91, 190, 0.36);
+  box-shadow: 0 22px 42px rgba(22, 91, 190, 0.16);
+}
+
+.leadership-center-col .lead-stat-card:nth-child(even):hover {
+  transform: perspective(1000px) rotateX(4deg) rotateY(5deg) translateY(-8px) scale(1.02);
+}
+
+.leadership-center-col .lead-stat-card:hover .lead-stat-num {
+  transform: translateZ(22px);
+}
+
+.leadership-center-col .lead-stat-card:hover .lead-stat-label {
+  transform: translateZ(12px);
 }
 
 .leadership-center-col .lead-stat-card:nth-child(2) {
@@ -1359,6 +1388,11 @@ img {
 .leadership-center-col .lead-stat-card:nth-child(4) {
   background: linear-gradient(145deg, var(--blue-primary) 0%, var(--text-dark-navy) 100%);
   box-shadow: 0 12px 28px rgba(22, 91, 190, 0.16);
+}
+
+.leadership-center-col .lead-stat-card:nth-child(3):hover,
+.leadership-center-col .lead-stat-card:nth-child(4):hover {
+  box-shadow: 0 24px 46px rgba(7, 29, 67, 0.28);
 }
 
 .leadership-center-col .lead-stat-card:nth-child(3) .lead-stat-num {
