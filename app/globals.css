@@ -625,7 +625,6 @@ img {
   overflow: hidden;
 }
 
-.slide-solutions .section-eyebrow,
 .slide-solutions .section-main-title,
 .slide-solutions .pill-number,
 .slide-solutions .pill-label,
@@ -639,9 +638,10 @@ img {
 }
 
 .section-eyebrow {
-  font-size: clamp(26px, 2.5vw, 34px);
+  font-family: var(--font-heading);
+  font-size: clamp(34px, 3.4vw, 48px);
   font-weight: 800;
-  letter-spacing: 0.04em;
+  letter-spacing: 0.03em;
   text-transform: uppercase;
   color: var(--blue-primary);
   margin-bottom: 12px;
