@@ -1247,9 +1247,9 @@ img {
 }
 
 .leadership-subtitle {
-  font-size: clamp(14.5px, 1.25vw, 17.5px);
+  font-size: clamp(16px, 1.4vw, 19px);
   font-weight: 500;
-  color: var(--text-muted-slate);
+  color: var(--text-dark-navy);
 }
 
 .leadership-body-grid {
