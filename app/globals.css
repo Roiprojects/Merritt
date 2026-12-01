@@ -1088,6 +1088,18 @@ img {
   overflow: hidden;
 }
 
+@keyframes barBlueTravel {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
 .outcomes-title::before,
 .leadership-title::before,
 .quality-top-heading::before,
@@ -1095,16 +1107,34 @@ img {
 .section-eyebrow::before {
   content: '';
   display: block;
-  width: 72px;
+  width: 84px;
   height: 4px;
-  background: linear-gradient(90deg, #0B48FF 0%, #5BA4E2 100%);
+  background: linear-gradient(
+    90deg,
+    #DBE5F5 0%,
+    #5BA4E2 35%,
+    #0B48FF 50%,
+    #5BA4E2 65%,
+    #DBE5F5 100%
+  );
+  background-size: 220% 100%;
   border-radius: 4px;
   margin-bottom: 14px;
-  animation: accentExpand 0.9s cubic-bezier(0.22, 1, 0.36, 1) both;
+  animation:
+    accentExpand 0.9s cubic-bezier(0.22, 1, 0.36, 1) both,
+    barBlueTravel 2.8s ease-in-out infinite;
 }
 
 .outcomes-title::before {
-  background: linear-gradient(90deg, #FFFFFF 0%, #5BA4E2 100%);
+  background: linear-gradient(
+    90deg,
+    rgba(91, 164, 226, 0.25) 0%,
+    #5BA4E2 35%,
+    #FFFFFF 50%,
+    #5BA4E2 65%,
+    rgba(91, 164, 226, 0.25) 100%
+  );
+  background-size: 220% 100%;
 }
 
 .outcomes-title {
