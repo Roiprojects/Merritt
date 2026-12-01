@@ -1286,21 +1286,15 @@ img {
 }
 
 .exclusive-focus-icon {
-  width: 72px;
-  height: 72px;
+  width: 68px;
+  height: 68px;
   object-fit: contain;
-  padding: 14px;
-  border-radius: 50%;
-  background: radial-gradient(circle, var(--bg-sky-panel) 0%, var(--bg-blue-pill-light) 100%);
-  border: 1.5px solid #C2D6F0;
-  box-shadow: 0 8px 22px rgba(22, 91, 190, 0.10);
   margin-bottom: 14px;
-  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease;
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .leadership-left-col:hover .exclusive-focus-icon {
   transform: scale(1.06);
-  box-shadow: 0 12px 28px rgba(22, 91, 190, 0.18);
 }
 
 .exclusive-focus-text {
