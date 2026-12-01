@@ -1540,7 +1540,7 @@ img {
 
 .matrix-card:hover {
   transform: translateY(-4px);
-  box-shadow: 0 12px 28px rgba(11, 72, 255, 0.16);
+  box-shadow: 0 10px 24px rgba(11, 72, 255, 0.10);
 }
 
 .matrix-card-body {
@@ -1553,11 +1553,6 @@ img {
   flex: 1;
   gap: 6px;
   background-color: var(--bg-white);
-  transition: background-color 0.3s cubic-bezier(0.22, 1, 0.36, 1);
-}
-
-.matrix-card:hover .matrix-card-body {
-  background-color: var(--blue-card-banner);
 }
 
 .matrix-card-heading {
@@ -1565,7 +1560,6 @@ img {
   font-weight: 700;
   color: var(--text-black);
   line-height: 1.28;
-  transition: color 0.3s ease;
 }
 
 .matrix-card-text {
@@ -1573,12 +1567,6 @@ img {
   font-weight: 400;
   color: var(--text-black);
   line-height: 1.42;
-  transition: color 0.3s ease;
-}
-
-.matrix-card:hover .matrix-card-heading,
-.matrix-card:hover .matrix-card-text {
-  color: var(--text-white);
 }
 
 .matrix-card-footer {
@@ -1589,14 +1577,6 @@ img {
   font-size: 15.5px;
   font-weight: 700;
   line-height: 1.25;
-  border-top: 1.5px solid transparent;
-  transition: background-color 0.3s cubic-bezier(0.22, 1, 0.36, 1), color 0.3s ease, border-color 0.3s ease;
-}
-
-.matrix-card:hover .matrix-card-footer {
-  background-color: var(--bg-white);
-  color: var(--blue-card-banner);
-  border-top-color: var(--blue-card-banner);
 }
 
 .matrix-card-footer.footer-bold {
