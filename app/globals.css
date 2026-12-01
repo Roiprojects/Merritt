@@ -681,13 +681,13 @@ img {
   display: flex;
   align-items: center;
   gap: 16px;
-  background-color: var(--bg-white);
-  border: 1px solid #DCE7F4;
-  border-left: 3px solid var(--blue-primary);
+  background-color: var(--bg-blue-pill-light);
+  border: 1px solid #C2D6F0;
+  border-left: 3.5px solid var(--blue-primary);
   border-radius: 10px;
   padding: 18px 20px;
   min-height: 78px;
-  box-shadow: 0 2px 10px rgba(18, 42, 75, 0.03);
+  box-shadow: 0 3px 12px rgba(18, 42, 75, 0.04);
   transition:
     transform 0.32s cubic-bezier(0.22, 1, 0.36, 1),
     background-color 0.32s ease,
@@ -697,23 +697,23 @@ img {
 
 .solution-pill:hover {
   transform: translateY(-3px);
-  background-color: var(--bg-card-soft);
-  border-color: #B4CBE8;
-  border-left-color: var(--blue-electric);
-  box-shadow: 0 12px 26px rgba(18, 42, 75, 0.07);
+  background-color: var(--blue-primary);
+  border-color: var(--blue-primary);
+  border-left-color: var(--blue-sky-stat);
+  box-shadow: 0 12px 26px rgba(22, 91, 190, 0.20);
 }
 
-/* Row 3 (07, 08, 09) delicate sky-blue tint from the same palette */
+/* Row 3 (07, 08, 09) subtle deeper sky-blue tone from the same palette */
 .solution-pill.pill-tinted {
-  background-color: #F4F8FE;
-  border-color: #D2E1F4;
-  border-left-color: var(--blue-sky-stat);
+  background-color: #CEDDF4;
+  border-color: #B4CBEB;
+  border-left-color: var(--text-dark-navy);
 }
 
 .solution-pill.pill-tinted:hover {
-  background-color: var(--bg-sky-panel);
-  border-color: #A9C6EA;
-  border-left-color: var(--blue-primary);
+  background-color: var(--text-dark-navy);
+  border-color: var(--text-dark-navy);
+  border-left-color: var(--blue-sky-stat);
 }
 
 .pill-number {
@@ -722,15 +722,15 @@ img {
   letter-spacing: 0.06em;
   color: var(--blue-primary);
   padding-right: 14px;
-  border-right: 1px solid #D5E2F1;
+  border-right: 1px solid rgba(22, 91, 190, 0.25);
   line-height: 1.4;
   flex-shrink: 0;
   transition: color 0.32s ease, border-color 0.32s ease;
 }
 
 .solution-pill:hover .pill-number {
-  color: var(--blue-electric);
-  border-right-color: #B4CBE8;
+  color: var(--blue-sky-stat);
+  border-right-color: rgba(255, 255, 255, 0.28);
 }
 
 .pill-label {
@@ -742,7 +742,7 @@ img {
 }
 
 .solution-pill:hover .pill-label {
-  color: var(--blue-primary);
+  color: var(--text-white);
 }
 
 .solutions-illustration {
