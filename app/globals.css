@@ -1421,40 +1421,58 @@ img {
   margin-top: 6px;
 }
 
-/* Right Column: Light Blue Panel (image8.png) + >$1.5bn, >26 & 9 (Clean Editorial Dividers) */
+/* Right Column: Executive Light-Blue Sidebar (image8.png) + >$1.5bn, >26 & 9 */
 .leadership-right-panel {
   position: relative;
   background-color: var(--bg-sky-panel);
-  background-image: url('/assets/image8.png');
-  background-size: 76% auto;
-  background-position: right -8px top -24px;
-  background-repeat: no-repeat;
-  border-left: 1.5px solid #D0E0F1;
+  background-image:
+    url('/assets/image8.png'),
+    linear-gradient(180deg, #EBF5FE 0%, #DCE8F8 100%);
+  background-size: 74% auto, 100% 100%;
+  background-position: right -8px top -20px, center center;
+  background-repeat: no-repeat, no-repeat;
+  border-left: 2px solid #C6DAF2;
   display: flex;
   flex-direction: column;
-  justify-content: flex-start;
-  padding: 132px 24px 40px 24px;
-  gap: 8px;
+  justify-content: center;
+  padding: 150px 28px 40px 28px;
+  gap: 14px;
   margin-top: -123px; /* Extends to top edge of slide */
 }
 
 .leadership-right-panel .lead-stat-card {
   background: transparent;
   border: none;
+  border-left: 3.5px solid var(--blue-primary);
   border-bottom: 1px solid rgba(22, 91, 190, 0.16);
   border-radius: 0;
-  padding: 18px 10px 20px 10px;
+  text-align: left;
+  padding: 16px 14px 20px 18px;
   box-shadow: none;
-  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+  transition:
+    transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+    border-left-color 0.35s ease,
+    background 0.35s ease;
 }
 
 .leadership-right-panel .lead-stat-card:last-child {
   border-bottom: none;
 }
 
+.leadership-right-panel .lead-stat-num {
+  font-size: clamp(30px, 2.7vw, 40px);
+  margin-bottom: 6px;
+}
+
+.leadership-right-panel .lead-stat-label {
+  font-size: clamp(13.5px, 1.08vw, 15.5px);
+  color: var(--text-dark-navy);
+}
+
 .leadership-right-panel .lead-stat-card:hover {
-  transform: translateX(4px);
-  background: transparent;
+  transform: translateX(6px);
+  border-left-color: var(--blue-electric);
+  background: linear-gradient(90deg, rgba(255, 255, 255, 0.52) 0%, rgba(255, 255, 255, 0) 100%);
   box-shadow: none;
 }
 
