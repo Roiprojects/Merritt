@@ -1447,15 +1447,15 @@ img {
     url('/assets/image8.png'),
     linear-gradient(180deg, #EBF5FE 0%, #DCE8F8 100%);
   background-size: 74% auto, 100% 100%;
-  background-position: right -8px top -20px, center center;
+  background-position: right -8px top 20px, center center;
   background-repeat: no-repeat, no-repeat;
   border-left: 2px solid #C6DAF2;
   display: flex;
   flex-direction: column;
   justify-content: center;
-  padding: 150px 28px 40px 28px;
+  padding: 215px 28px 40px 28px;
   gap: 14px;
-  margin-top: -123px; /* Extends to top edge of slide */
+  margin-top: -205px; /* Flush with top edge of slide, clipped cleanly by overflow: hidden */
 }
 
 .leadership-right-panel .lead-stat-card {
