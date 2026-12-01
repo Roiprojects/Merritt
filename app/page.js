@@ -281,7 +281,7 @@ export default function HomePage() {
           </h2>
           <p
             className="section-subtitle reveal reveal-delay-2"
-            style={{ color: '#697C92' }}
+            style={{ color: '#1E2D40' }}
           >
             Deep domain knowledge meets a function-first engineering mindset. We
             work collaboratively, continuously improve and build reliable,
