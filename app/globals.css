@@ -621,7 +621,7 @@ img {
   position: relative;
   width: 100%;
   background-color: var(--bg-white);
-  padding: 76px 5.4vw 72px 5.4vw;
+  padding: 42px 5.4vw 64px 5.4vw;
   overflow: hidden;
 }
 
