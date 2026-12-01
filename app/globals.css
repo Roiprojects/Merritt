@@ -1306,34 +1306,15 @@ img {
   line-height: 1.28;
 }
 
-@keyframes brainFloatPulse {
-  0%, 100% {
-    transform: perspective(900px) rotateY(-4deg) translateY(0px) scale(1);
-    filter: drop-shadow(0 8px 16px rgba(22, 91, 190, 0.10));
-  }
-  50% {
-    transform: perspective(900px) rotateY(5deg) translateY(-14px) scale(1.06);
-    filter: drop-shadow(0 18px 30px rgba(22, 91, 190, 0.22));
-  }
-}
-
 .leadership-brain-img {
-  width: 112%;
-  max-width: 440px;
+  width: 110%;
+  max-width: 420px;
   height: auto;
   object-fit: contain;
   margin-top: 0;
   mix-blend-mode: multiply;
   mask-image: radial-gradient(circle, #000 58%, transparent 94%);
   -webkit-mask-image: radial-gradient(circle, #000 58%, transparent 94%);
-  will-change: transform;
-  animation: brainFloatPulse 4.4s ease-in-out infinite;
-  transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
-}
-
-.leadership-left-col:hover .leadership-brain-img {
-  animation-play-state: paused;
-  transform: translateY(-6px) scale(1.07);
 }
 
 /* Center Column: 2x2 Classy Tonal Color Blocks (>4750, >200, 8, >100) with Smooth 3D Hover */
