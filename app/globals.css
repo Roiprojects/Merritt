@@ -1282,31 +1282,54 @@ img {
   flex-direction: column;
   align-items: center;
   text-align: center;
-  margin-bottom: 0;
+  margin-bottom: 4px;
 }
 
 .exclusive-focus-icon {
-  width: 64px;
-  height: 64px;
+  width: 72px;
+  height: 72px;
   object-fit: contain;
-  margin-bottom: 10px;
-  mix-blend-mode: multiply;
+  padding: 14px;
+  border-radius: 50%;
+  background: radial-gradient(circle, var(--bg-sky-panel) 0%, var(--bg-blue-pill-light) 100%);
+  border: 1.5px solid #C2D6F0;
+  box-shadow: 0 8px 22px rgba(22, 91, 190, 0.10);
+  margin-bottom: 14px;
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease;
+}
+
+.leadership-left-col:hover .exclusive-focus-icon {
+  transform: scale(1.06);
+  box-shadow: 0 12px 28px rgba(22, 91, 190, 0.18);
 }
 
 .exclusive-focus-text {
-  font-size: clamp(18.5px, 1.55vw, 22px);
-  font-weight: 700;
-  color: var(--text-heading-navy);
+  font-size: clamp(19px, 1.6vw, 23px);
+  font-weight: 800;
+  color: var(--text-dark-navy);
   line-height: 1.28;
+}
+
+.exclusive-focus-text::after {
+  content: '';
+  display: block;
+  width: 48px;
+  height: 3px;
+  margin: 12px auto 0 auto;
+  border-radius: 3px;
+  background: linear-gradient(90deg, var(--blue-primary) 0%, var(--blue-sky-stat) 100%);
 }
 
 .leadership-brain-img {
   width: 100%;
-  max-width: 320px;
+  max-width: 330px;
   height: auto;
   object-fit: contain;
   margin-top: 0;
   mix-blend-mode: multiply;
+  mask-image: radial-gradient(circle, #000 54%, transparent 90%);
+  -webkit-mask-image: radial-gradient(circle, #000 54%, transparent 90%);
+  animation: floatSlow 6s ease-in-out infinite;
   transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
