@@ -991,9 +991,9 @@ img {
   position: relative;
   width: 100%;
   min-height: 680px;
-  background-color: var(--bg-white);
+  background: linear-gradient(135deg, var(--bg-dark-navy-strip) 0%, #0B2554 55%, var(--bg-dark-navy-strip) 100%);
   padding: 76px 5.4vw 76px 5.4vw;
-  border-top: 2px solid #D8E5F4;
+  border-top: 2px solid rgba(91, 164, 226, 0.25);
   overflow: hidden;
 }
 
@@ -1012,17 +1012,25 @@ img {
   animation: accentExpand 0.9s cubic-bezier(0.22, 1, 0.36, 1) both;
 }
 
+.outcomes-title::before {
+  background: linear-gradient(90deg, #FFFFFF 0%, #5BA4E2 100%);
+}
+
 .outcomes-title {
+  position: relative;
+  z-index: 2;
   font-size: clamp(30px, 3vw, 42px);
   font-weight: 800;
-  color: #4472C4; /* scheme:accent1 */
+  color: var(--text-white);
   margin-bottom: 10px;
 }
 
 .outcomes-subtitle {
+  position: relative;
+  z-index: 2;
   font-size: clamp(14.5px, 1.25vw, 17.5px);
   font-weight: 400;
-  color: #4472C4;
+  color: rgba(255, 255, 255, 0.9);
   margin-bottom: 48px;
 }
 
@@ -1035,7 +1043,8 @@ img {
   max-width: 740px;
   pointer-events: none;
   z-index: 1;
-  opacity: 0.85;
+  opacity: 0.95;
+  filter: drop-shadow(0 0 22px rgba(91, 164, 226, 0.25));
 }
 
 .outcomes-metrics-layout {
@@ -1057,7 +1066,7 @@ img {
 .outcome-stat-block {
   background: transparent;
   border: none;
-  border-top: 2.5px solid rgba(1, 69, 238, 0.24);
+  border-top: 2.5px solid rgba(91, 164, 226, 0.38);
   padding: 20px 8px 14px 4px;
   display: flex;
   flex-direction: column;
@@ -1067,43 +1076,48 @@ img {
 
 .outcome-stat-block:hover {
   transform: translateY(-4px);
-  border-top-color: var(--blue-electric);
+  border-top-color: var(--text-white);
 }
 
 .outcome-big-num {
   font-family: var(--font-heavy);
   font-size: clamp(36px, 3.4vw, 48px);
   font-weight: 900;
-  color: var(--blue-electric);
+  color: var(--text-white);
   line-height: 1.08;
   letter-spacing: -0.02em;
   margin-bottom: 10px;
+  text-shadow: 0 2px 12px rgba(7, 29, 67, 0.45);
 }
 
 .outcome-desc {
   font-size: clamp(14.5px, 1.25vw, 17.5px);
   font-weight: 500;
-  color: var(--text-heading-navy);
+  color: var(--blue-sky-stat);
   line-height: 1.4;
+  text-shadow: 0 2px 10px rgba(7, 29, 67, 0.45);
 }
 
 /* Unified Velocity Spotlight Card (87 + 56 days together) */
 .outcomes-spotlight-card {
-  background: linear-gradient(155deg, var(--bg-card-soft) 0%, var(--bg-sky-panel) 100%);
-  border: 1.5px solid #C8DCF4;
-  border-top: 4px solid var(--blue-electric);
+  background: rgba(18, 42, 75, 0.68);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1.5px solid rgba(91, 164, 226, 0.35);
+  border-top: 4px solid var(--blue-sky-stat);
   border-radius: 18px;
   padding: 32px 34px;
   display: flex;
   flex-direction: column;
   gap: 22px;
-  box-shadow: 0 16px 38px rgba(18, 42, 75, 0.07);
-  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease;
+  box-shadow: 0 20px 44px rgba(0, 0, 0, 0.25);
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease, border-color 0.35s ease;
 }
 
 .outcomes-spotlight-card:hover {
   transform: translateY(-4px);
-  box-shadow: 0 22px 44px rgba(1, 69, 238, 0.12);
+  border-color: rgba(91, 164, 226, 0.65);
+  box-shadow: 0 24px 50px rgba(0, 0, 0, 0.32);
 }
 
 .spotlight-eyebrow {
@@ -1112,7 +1126,8 @@ img {
   font-weight: 800;
   letter-spacing: 0.1em;
   text-transform: uppercase;
-  color: var(--blue-primary);
+  color: var(--text-white);
+  opacity: 0.9;
 }
 
 .spotlight-stat-group .outcome-big-num {
@@ -1122,7 +1137,7 @@ img {
 .spotlight-divider {
   width: 100%;
   height: 1px;
-  background: linear-gradient(90deg, #B8D0EC 0%, rgba(184, 208, 236, 0.2) 100%);
+  background: linear-gradient(90deg, rgba(91, 164, 226, 0.45) 0%, rgba(91, 164, 226, 0.1) 100%);
 }
 
 /* ==========================================================================
