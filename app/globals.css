@@ -684,6 +684,69 @@ img {
   z-index: 1;
 }
 
+/* Subtle 3D Wave Animation flowing through the diagonal background bar */
+.solutions-wave-layer {
+  position: absolute !important;
+  inset: -4%;
+  z-index: 0 !important;
+  pointer-events: none;
+  overflow: hidden;
+  perspective: 1000px;
+}
+
+.solutions-wave-svg {
+  width: 112%;
+  height: 100%;
+  margin-left: -6%;
+  transform-style: preserve-3d;
+}
+
+.wave-ribbon {
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+.wave-ribbon-1 {
+  fill: rgba(7, 29, 67, 0.055);
+  animation: wave3DFlowA 11s ease-in-out infinite alternate;
+}
+
+.wave-ribbon-2 {
+  fill: rgba(22, 91, 190, 0.045);
+  animation: wave3DFlowB 14s ease-in-out infinite alternate;
+}
+
+.wave-ribbon-3 {
+  fill: none;
+  stroke: rgba(7, 29, 67, 0.11);
+  stroke-width: 1.8;
+  animation: wave3DFlowA 9s ease-in-out infinite alternate-reverse;
+}
+
+@keyframes wave3DFlowA {
+  0% {
+    transform: perspective(900px) rotateX(8deg) rotateY(-6deg) translate3d(-2%, 1%, 0px) scaleY(1);
+  }
+  50% {
+    transform: perspective(900px) rotateX(-6deg) rotateY(5deg) translate3d(2%, -2%, 22px) scaleY(1.06);
+  }
+  100% {
+    transform: perspective(900px) rotateX(6deg) rotateY(8deg) translate3d(0%, 2%, 10px) scaleY(0.96);
+  }
+}
+
+@keyframes wave3DFlowB {
+  0% {
+    transform: perspective(900px) rotateX(-7deg) rotateY(6deg) translate3d(2%, -1%, 10px) scaleY(0.97);
+  }
+  50% {
+    transform: perspective(900px) rotateX(8deg) rotateY(-5deg) translate3d(-2%, 2%, 28px) scaleY(1.08);
+  }
+  100% {
+    transform: perspective(900px) rotateX(-5deg) rotateY(-7deg) translate3d(1%, -2%, 0px) scaleY(1.02);
+  }
+}
+
 .slide-solutions .section-eyebrow,
 .slide-solutions .section-main-title,
 .slide-solutions .pill-number,

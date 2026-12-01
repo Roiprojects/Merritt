@@ -137,6 +137,30 @@ export default function HomePage() {
             SLIDE 3: OUR SOLUTIONS — DEEP ENGINEERING EXPERTISE
             ==================================================================== */}
         <section className="slide-solutions" id="our-solutions">
+          {/* Subtle 3D Flowing Wave Ribbons in Background */}
+          <div className="solutions-wave-layer" aria-hidden="true">
+            <svg
+              className="solutions-wave-svg"
+              viewBox="0 0 1440 520"
+              fill="none"
+              preserveAspectRatio="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                className="wave-ribbon wave-ribbon-1"
+                d="M-80 390 C 260 270, 560 470, 920 260 C 1180 110, 1340 160, 1520 60 L 1520 210 C 1320 300, 1140 240, 880 390 C 540 580, 240 380, -80 490 Z"
+              />
+              <path
+                className="wave-ribbon wave-ribbon-2"
+                d="M-80 430 C 300 310, 620 490, 980 280 C 1220 140, 1360 190, 1520 100 L 1520 260 C 1340 340, 1180 290, 920 430 C 580 610, 280 420, -80 520 Z"
+              />
+              <path
+                className="wave-ribbon wave-ribbon-3"
+                d="M220 480 C 520 340, 780 430, 1080 230 C 1280 95, 1400 130, 1540 40"
+              />
+            </svg>
+          </div>
+
           <div className="section-eyebrow reveal">OUR SOLUTIONS</div>
           <h2 className="section-main-title reveal reveal-delay-1">
             Deep engineering expertise. End-to-end capability.
