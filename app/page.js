@@ -438,7 +438,7 @@ export default function HomePage() {
             <div className="leadership-left-col reveal">
               <div className="exclusive-focus-box">
                 <img
-                  src="/assets/target-focus.png"
+                  src="/assets/target-focus.png?v=2"
                   alt="Focus Icon"
                   className="exclusive-focus-icon"
                 />
