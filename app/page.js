@@ -1,6 +1,7 @@
 'use client';
 
 import { useState, useEffect } from 'react';
+import Link from 'next/link';
 import TopHeader from './components/TopHeader';
 import NetworkGraphic from './components/NetworkGraphic';
 
@@ -75,9 +76,9 @@ export default function HomePage() {
                     <a href="#how-we-work">Engineering Staffing</a>
                   </li>
                   <li>
-                    <a href="#product-design-development">
+                    <Link href="/product-engineering">
                       Product Engineering
-                    </a>
+                    </Link>
                   </li>
                   <li>
                     <a href="#our-solutions">Manufacturing Solutions</a>
