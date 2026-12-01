@@ -354,8 +354,8 @@ export default function HomePage() {
           </p>
 
           <div className="outcomes-metrics-layout">
-            {/* Left Column */}
-            <div className="outcomes-col">
+            {/* Left 2x2 Architectural KPI Grid over Hand & Gears */}
+            <div className="outcomes-left-grid">
               <div className="outcome-stat-block reveal">
                 <div className="outcome-big-num">&gt;160</div>
                 <div className="outcome-desc">
@@ -364,18 +364,7 @@ export default function HomePage() {
                   engineered
                 </div>
               </div>
-              <div className="outcome-stat-block reveal reveal-delay-1">
-                <div className="outcome-big-num">&gt;50</div>
-                <div className="outcome-desc">
-                  Proto machines
-                  <br />
-                  built
-                </div>
-              </div>
-            </div>
 
-            {/* Middle Column */}
-            <div className="outcomes-col">
               <div className="outcome-stat-block reveal reveal-delay-1">
                 <div className="outcome-big-num">38% - 40%</div>
                 <div className="outcome-desc">
@@ -384,6 +373,16 @@ export default function HomePage() {
                   cost savings
                 </div>
               </div>
+
+              <div className="outcome-stat-block reveal reveal-delay-1">
+                <div className="outcome-big-num">&gt;50</div>
+                <div className="outcome-desc">
+                  Proto machines
+                  <br />
+                  built
+                </div>
+              </div>
+
               <div className="outcome-stat-block reveal reveal-delay-2">
                 <div className="outcome-big-num">&gt;45%</div>
                 <div className="outcome-desc">
@@ -392,17 +391,17 @@ export default function HomePage() {
               </div>
             </div>
 
-            {/* Right Column */}
-            <div className="outcomes-col">
-              <div className="outcome-stat-block reveal reveal-delay-2">
+            {/* Right Unified Spotlight Card: 87 + 56 days together */}
+            <div className="outcomes-spotlight-card reveal reveal-delay-2">
+              <div className="spotlight-eyebrow">TALENT VELOCITY</div>
+              <div className="spotlight-stat-group">
                 <div className="outcome-big-num">87</div>
                 <div className="outcome-desc">
-                  Engineering talent
-                  <br />
-                  ramp-up in
+                  Engineering talent ramp-up in
                 </div>
               </div>
-              <div className="outcome-stat-block reveal reveal-delay-3">
+              <div className="spotlight-divider"></div>
+              <div className="spotlight-stat-group">
                 <div className="outcome-big-num">56 days</div>
                 <div className="outcome-desc">for single project</div>
               </div>
