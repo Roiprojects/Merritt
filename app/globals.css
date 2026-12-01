@@ -1282,14 +1282,16 @@ img {
   flex-direction: column;
   align-items: center;
   text-align: center;
+  width: 100%;
   margin-bottom: 4px;
 }
 
 .exclusive-focus-icon {
+  display: block;
   width: 88px;
   height: 88px;
   object-fit: contain;
-  margin-bottom: 14px;
+  margin: 0 auto 14px auto;
   transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
@@ -1302,16 +1304,6 @@ img {
   font-weight: 800;
   color: var(--text-dark-navy);
   line-height: 1.28;
-}
-
-.exclusive-focus-text::after {
-  content: '';
-  display: block;
-  width: 48px;
-  height: 3px;
-  margin: 12px auto 0 auto;
-  border-radius: 3px;
-  background: linear-gradient(90deg, var(--blue-primary) 0%, var(--blue-sky-stat) 100%);
 }
 
 .leadership-brain-img {
