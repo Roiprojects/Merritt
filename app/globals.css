@@ -1012,15 +1012,11 @@ img {
 }
 
 @keyframes accentFlow {
-  0%, 100% {
-    width: 56px;
-    background-position: 0% 50%;
-    opacity: 0.85;
+  0% {
+    background-position: 120% 0%;
   }
-  50% {
-    width: 96px;
-    background-position: 100% 50%;
-    opacity: 1;
+  100% {
+    background-position: -120% 0%;
   }
 }
 
@@ -1033,16 +1029,30 @@ img {
   display: block;
   width: 72px;
   height: 4px;
-  background: linear-gradient(90deg, #0B48FF 0%, #5BA4E2 50%, #0B48FF 100%);
-  background-size: 200% 100%;
+  background: linear-gradient(
+    90deg,
+    #0B48FF 0%,
+    #165BBE 32%,
+    #FFFFFF 50%,
+    #5BA4E2 68%,
+    #0B48FF 100%
+  );
+  background-size: 220% 100%;
   border-radius: 4px;
   margin-bottom: 14px;
-  animation: accentFlow 3.4s ease-in-out infinite;
+  animation: accentFlow 2.4s linear infinite;
 }
 
 .outcomes-title::before {
-  background: linear-gradient(90deg, #FFFFFF 0%, #5BA4E2 50%, #FFFFFF 100%);
-  background-size: 200% 100%;
+  background: linear-gradient(
+    90deg,
+    #165BBE 0%,
+    #5BA4E2 32%,
+    #FFFFFF 50%,
+    #5BA4E2 68%,
+    #165BBE 100%
+  );
+  background-size: 220% 100%;
 }
 
 .outcomes-title {
