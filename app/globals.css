@@ -705,10 +705,11 @@ img {
 }
 
 .section-subtitle {
-  font-size: clamp(16.5px, 1.4vw, 19.5px);
-  font-weight: 500;
-  color: var(--text-muted-slate);
-  max-width: 1020px;
+  font-size: clamp(18px, 1.65vw, 22px);
+  font-weight: 600;
+  color: var(--text-dark-navy);
+  line-height: 1.5;
+  max-width: 1080px;
   margin-bottom: 38px;
 }
 
