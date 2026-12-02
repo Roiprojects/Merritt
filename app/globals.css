@@ -1572,7 +1572,7 @@ img {
 }
 
 .signatory-name {
-  font-size: 16px;
+  font-size: 20px;
   font-weight: 700;
   color: var(--text-heading-navy);
   margin-bottom: 4px;
@@ -1583,13 +1583,13 @@ img {
 }
 
 .signatory-role {
-  font-size: 12.5px;
+  font-size: 15px;
   font-weight: 400;
   color: var(--text-muted-body);
 }
 
 .slide-quality .signatory-role {
-  color: rgba(255, 255, 255, 0.78);
+  color: rgba(255, 255, 255, 0.85);
 }
 
 .urs-badges-row {
