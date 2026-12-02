@@ -39,19 +39,10 @@ export default function EngineeringStaffingPage() {
                   </li>
                 </ul>
 
-                <div style={{ marginBottom: '26px' }}>
+                <div>
                   <span className="staffing-pill-eyebrow">
                     PEOPLE &bull; EXPERTISE &bull; OPPORTUNITY
                   </span>
-                </div>
-
-                <div className="staffing-hero-actions">
-                  <Link href="/contact" className="staffing-cta-primary">
-                    LET&apos;S GROW TOGETHER &rarr;
-                  </Link>
-                  <a href="#engagement-models" className="staffing-cta-secondary">
-                    Explore Engagement Models
-                  </a>
                 </div>
               </div>
 
