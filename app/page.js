@@ -300,7 +300,7 @@ export default function HomePage() {
             {/* Right Merritt Gears/Brain/Circuit Illustration */}
             <div className="solutions-illustration reveal reveal-delay-2">
               <img
-                src="/assets/image6.png?v=2"
+                src="/assets/solutions-brain-glow.png"
                 alt="Merritt Innovative Engineering Solutions"
               />
             </div>
