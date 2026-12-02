@@ -714,7 +714,7 @@ img {
 
 .solutions-middle-layout {
   display: block;
-  max-width: 60%;
+  max-width: 57%;
   margin-bottom: 42px;
 }
 
@@ -805,8 +805,8 @@ img {
   position: absolute;
   top: 0;
   right: 0;
-  width: 43%;
-  height: calc(100% - 76px);
+  width: 42%;
+  height: 100%;
   pointer-events: none;
   z-index: 1;
   display: flex;
