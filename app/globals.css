@@ -805,13 +805,27 @@ img {
   position: absolute;
   top: 0;
   right: 0;
-  width: 47%;
+  width: 43%;
   height: calc(100% - 76px);
   pointer-events: none;
   z-index: 1;
   display: flex;
   justify-content: flex-end;
   align-items: stretch;
+  -webkit-mask-image: linear-gradient(
+    to right,
+    transparent 0%,
+    rgba(0, 0, 0, 0.35) 14%,
+    rgba(0, 0, 0, 0.85) 28%,
+    #000000 42%
+  );
+  mask-image: linear-gradient(
+    to right,
+    transparent 0%,
+    rgba(0, 0, 0, 0.35) 14%,
+    rgba(0, 0, 0, 0.85) 28%,
+    #000000 42%
+  );
 }
 
 .solutions-illustration img {
