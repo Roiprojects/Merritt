@@ -2272,7 +2272,7 @@ img {
   justify-content: space-between;
   align-items: flex-start;
   gap: 20px;
-  margin-bottom: 34px;
+  margin-bottom: 22px;
   flex-wrap: wrap;
 }
 
@@ -2296,7 +2296,11 @@ img {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 36px;
-  align-items: center;
+  align-items: start;
+}
+
+.staffing-hero-copy {
+  padding-top: 6px;
 }
 
 .staffing-hero-title {
@@ -2325,8 +2329,8 @@ img {
   list-style: none;
   display: flex;
   flex-direction: column;
-  gap: 12px;
-  margin-bottom: 26px;
+  gap: 16px;
+  margin-bottom: 34px;
 }
 
 .staffing-hero-points li {
