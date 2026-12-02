@@ -14,22 +14,22 @@ export default function EngineeringServicesPage() {
 
       <main>
         <section
-          className="slide-matrix-section"
+          className="slide-matrix-section engineering-services-enhanced"
           id="engineering-services-offerings"
           style={{ minHeight: 'calc(100vh - 92px)', borderTop: 'none' }}
         >
           <div className="matrix-top-bar reveal">
-            <h1 className="matrix-section-title">
-              Engineering services offerings
-            </h1>
-            <Link
-              href="/"
-              style={{
-                fontSize: '14px',
-                fontWeight: 700,
-                color: '#165BBE',
-              }}
-            >
+            <div>
+              <span className="es-eyebrow">CAPABILITIES &amp; DELIVERY</span>
+              <h1 className="matrix-section-title">
+                Engineering services offerings
+              </h1>
+              <p className="es-subtitle">
+                End-to-end engineering support across CAD, simulation,
+                prototyping, compliance, documentation, and supply chain.
+              </p>
+            </div>
+            <Link href="/" className="es-back-link">
               &larr; Back to Home
             </Link>
           </div>
