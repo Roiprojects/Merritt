@@ -670,7 +670,11 @@ img {
   z-index: 1;
 }
 
-.slide-solutions .section-main-title,
+.slide-solutions .section-main-title {
+  font-family: 'Poppins', 'Outfit', sans-serif;
+  letter-spacing: -0.02em;
+}
+
 .slide-solutions .pill-number,
 .slide-solutions .pill-label,
 .slide-solutions .banner-stat-highlight {

@@ -18,7 +18,7 @@ export default function RootLayout({ children }) {
           crossOrigin="anonymous"
         />
         <link
-          href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400&family=Montserrat:ital,wght@0,400..700;1,400..700&family=Outfit:wght@500..800&family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:ital,wght@0,400..700;1,400..700&family=Space+Grotesk:wght@500..700&display=swap"
+          href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400&family=Montserrat:ital,wght@0,400..700;1,400..700&family=Outfit:wght@500..800&family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:ital,wght@0,400..700;1,400..700&family=Poppins:wght@600;700;800&family=Space+Grotesk:wght@500..700&display=swap"
           rel="stylesheet"
         />
       </head>
