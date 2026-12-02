@@ -626,13 +626,13 @@ img {
   position: relative;
   width: 100%;
   background: linear-gradient(90deg, #ffffff 0%, #f8fbff 54%, #e9f2ff 100%);
-  padding: 46px 4.2vw 58px 5.4vw;
+  padding: 46px 5.4vw 58px 5.4vw;
   overflow: hidden;
 }
 
-.slide-solutions > * {
+.slide-solutions > *:not(.solutions-illustration) {
   position: relative;
-  z-index: 1;
+  z-index: 2;
 }
 
 .slide-solutions .section-eyebrow {
@@ -713,10 +713,8 @@ img {
 }
 
 .solutions-middle-layout {
-  display: grid;
-  grid-template-columns: 1.35fr 1fr;
-  gap: 24px;
-  align-items: center;
+  display: block;
+  max-width: 60%;
   margin-bottom: 42px;
 }
 
@@ -804,25 +802,24 @@ img {
 }
 
 .solutions-illustration {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 47%;
+  height: calc(100% - 76px);
+  pointer-events: none;
+  z-index: 1;
   display: flex;
   justify-content: flex-end;
-  align-items: center;
-  position: relative;
-  padding: 0;
+  align-items: stretch;
 }
 
 .solutions-illustration img {
-  position: relative;
-  z-index: 1;
   width: 100%;
-  max-width: 580px;
-  height: auto;
-  object-fit: contain;
-  transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
-}
-
-.solutions-illustration:hover img {
-  transform: scale(1.02);
+  height: 100%;
+  max-width: none;
+  object-fit: cover;
+  object-position: right center;
 }
 
 /* Dark Navy Bottom Banner (#071D43) */
@@ -2851,7 +2848,13 @@ img {
    ========================================================================== */
 @media (max-width: 1100px) {
   .solutions-middle-layout {
-    grid-template-columns: 1fr;
+    max-width: 100%;
+  }
+  .solutions-illustration {
+    position: static;
+    width: 100%;
+    height: auto;
+    margin-bottom: 32px;
   }
   .pillars-grid {
     grid-template-columns: repeat(2, 1fr);

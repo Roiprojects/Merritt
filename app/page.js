@@ -296,14 +296,14 @@ export default function HomePage() {
                 </span>
               </div>
             </div>
+          </div>
 
-            {/* Right Merritt Gears/Brain/Circuit Illustration */}
-            <div className="solutions-illustration reveal reveal-delay-2">
-              <img
-                src="/assets/solutions-brain-glow.png"
-                alt="Merritt Innovative Engineering Solutions"
-              />
-            </div>
+          {/* Right Merritt Gears/Brain/Circuit Illustration (full right-side cover) */}
+          <div className="solutions-illustration reveal reveal-delay-2">
+            <img
+              src="/assets/solutions-brain-glow.png"
+              alt="Merritt Innovative Engineering Solutions"
+            />
           </div>
 
           {/* Dark Navy Bottom Banner (#071D43) */}
