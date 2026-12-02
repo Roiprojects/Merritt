@@ -1929,10 +1929,10 @@ img {
 
 .engineering-services-enhanced .matrix-section-title {
   font-family: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
-  font-size: clamp(32px, 3vw, 44px);
+  font-size: clamp(40px, 4vw, 56px);
   font-weight: 800;
   letter-spacing: -0.02em;
-  color: #0b1f3a;
+  color: #165bbe;
   line-height: 1.15;
 }
 
