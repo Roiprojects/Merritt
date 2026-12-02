@@ -109,11 +109,6 @@ export default function EngineeringStaffingPage() {
                 </p>
               </article>
             </div>
-
-            <div className="staffing-slide-meta">
-              <span>M.KONNEKT &nbsp;|&nbsp; STAFFING SOLUTIONS</span>
-              <span>02</span>
-            </div>
           </div>
         </section>
 
@@ -186,11 +181,6 @@ export default function EngineeringStaffingPage() {
             <div className="staffing-callout-banner reveal">
               A workforce approach designed to support a positive, diverse and
               capable team culture.
-            </div>
-
-            <div className="staffing-slide-meta">
-              <span>M.KONNEKT &nbsp;|&nbsp; STAFFING SOLUTIONS</span>
-              <span>03</span>
             </div>
           </div>
         </section>
@@ -300,11 +290,6 @@ export default function EngineeringStaffingPage() {
               <span>FUTURE-READY TALENT</span>
               <span>BUSINESS GROWTH</span>
             </div>
-
-            <div className="staffing-slide-meta">
-              <span>M.KONNEKT &nbsp;|&nbsp; STAFFING SOLUTIONS</span>
-              <span>04</span>
-            </div>
           </div>
         </section>
 
@@ -395,11 +380,6 @@ export default function EngineeringStaffingPage() {
                 </ul>
               </article>
             </div>
-
-            <div className="staffing-slide-meta">
-              <span>M.KONNEKT &nbsp;|&nbsp; STAFFING SOLUTIONS</span>
-              <span>05</span>
-            </div>
           </div>
         </section>
 
@@ -437,11 +417,6 @@ export default function EngineeringStaffingPage() {
                   className="staffing-tap-img"
                 />
               </div>
-            </div>
-
-            <div className="staffing-slide-meta">
-              <span>M.KONNEKT &nbsp;|&nbsp; STAFFING SOLUTIONS</span>
-              <span>06</span>
             </div>
           </div>
         </section>
@@ -531,11 +506,6 @@ export default function EngineeringStaffingPage() {
                   Stay ready for what&apos;s next
                 </div>
               </div>
-            </div>
-
-            <div className="staffing-slide-meta staffing-slide-meta-dark">
-              <span>M.KONNEKT &nbsp;|&nbsp; STAFFING SOLUTIONS</span>
-              <span>07</span>
             </div>
           </div>
         </section>
