@@ -1932,7 +1932,7 @@ img {
   font-size: clamp(40px, 4vw, 56px);
   font-weight: 800;
   letter-spacing: -0.02em;
-  color: #165bbe;
+  color: var(--text-black);
   line-height: 1.15;
 }
 
