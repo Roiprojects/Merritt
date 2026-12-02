@@ -73,7 +73,9 @@ export default function HomePage() {
                     </Link>
                   </li>
                   <li>
-                    <a href="#how-we-work">Engineering Staffing</a>
+                    <Link href="/engineering-staffing">
+                      Engineering Staffing
+                    </Link>
                   </li>
                   <li>
                     <Link href="/product-engineering">
