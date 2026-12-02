@@ -2262,7 +2262,7 @@ img {
 }
 
 .staffing-hero {
-  background: linear-gradient(90deg, #cfe0fa 0%, #e7f0fd 46%, #ffffff 100%);
+  background: linear-gradient(90deg, #ffffff 0%, #eff5ff 38%, #bad6fc 76%, #88b8f8 100%);
   padding: 28px 0 64px 0;
   border-bottom: 1.5px solid #dbe7f7;
 }
