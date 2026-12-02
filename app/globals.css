@@ -1420,16 +1420,16 @@ img {
 
 .lead-stat-num {
   font-family: var(--font-heavy);
-  font-size: clamp(32px, 3.2vw, 46px);
+  font-size: clamp(42px, 4vw, 58px);
   font-weight: 900;
   color: var(--blue-electric);
-  line-height: 1.08;
-  margin-bottom: 10px;
+  line-height: 1.06;
+  margin-bottom: 12px;
 }
 
 .lead-stat-label {
-  font-size: clamp(14px, 1.15vw, 16px);
-  font-weight: 500;
+  font-size: clamp(17px, 1.4vw, 20px);
+  font-weight: 600;
   color: var(--text-heading-navy);
   line-height: 1.42;
 }
@@ -1488,12 +1488,13 @@ img {
 }
 
 .leadership-right-panel .lead-stat-num {
-  font-size: clamp(30px, 2.7vw, 40px);
+  font-size: clamp(36px, 3.2vw, 48px);
   margin-bottom: 6px;
 }
 
 .leadership-right-panel .lead-stat-label {
-  font-size: clamp(13.5px, 1.08vw, 15.5px);
+  font-size: clamp(15.5px, 1.25vw, 18px);
+  font-weight: 600;
   color: var(--text-dark-navy);
 }
 
