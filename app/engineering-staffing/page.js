@@ -32,10 +32,12 @@ export default function EngineeringStaffingPage() {
 
             <div className="staffing-hero-grid">
               <div className="staffing-hero-copy reveal">
-                <p className="staffing-hero-lead">
-                  Connecting people with stellar companies. Connecting skilled
-                  professionals with their ideal careers.
-                </p>
+                <ul className="staffing-hero-points">
+                  <li>Connecting people with stellar companies</li>
+                  <li>
+                    Connecting skilled professionals with their ideal careers
+                  </li>
+                </ul>
 
                 <div style={{ marginBottom: '26px' }}>
                   <span className="staffing-pill-eyebrow">

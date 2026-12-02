@@ -2318,6 +2318,34 @@ img {
   margin-bottom: 24px;
 }
 
+.staffing-hero-points {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 26px;
+}
+
+.staffing-hero-points li {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  font-size: clamp(18px, 1.55vw, 22px);
+  font-weight: 600;
+  color: #1f395c;
+  line-height: 1.45;
+}
+
+.staffing-hero-points li::before {
+  content: '';
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background-color: #165bbe;
+  margin-top: 10px;
+  flex-shrink: 0;
+}
+
 .staffing-hero-badges {
   display: flex;
   flex-direction: column;
