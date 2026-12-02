@@ -2640,17 +2640,20 @@ img {
 }
 
 .staffing-card-text {
-  font-size: 16px;
+  font-size: 16.5px;
   font-weight: 500;
-  color: #1f3654;
+  color: #0f2440;
   line-height: 1.58;
 }
 
 .staffing-process-top {
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  margin-bottom: 14px;
+  justify-content: flex-start;
+  gap: 14px;
+  padding-bottom: 14px;
+  margin-bottom: 16px;
+  border-bottom: 1.5px solid #e1ebf8;
 }
 
 .staffing-process-top .staffing-process-num {
@@ -2658,20 +2661,18 @@ img {
 }
 
 .staffing-process-tag {
-  font-size: 13px;
+  font-size: 20px;
   font-weight: 800;
-  letter-spacing: 0.08em;
-  color: #ffffff;
-  background-color: #165bbe;
-  padding: 5px 12px;
-  border-radius: 999px;
+  letter-spacing: 0.04em;
+  color: #0b1f3a;
 }
 
 .staffing-callout-banner {
   margin-top: 28px;
   background: linear-gradient(135deg, #0d2d5e 0%, #165bbe 100%);
+  border-left: 5px solid #47b5ff;
   color: #ffffff;
-  font-size: 18px;
+  font-size: 18.5px;
   font-weight: 700;
   text-align: center;
   padding: 18px 24px;
