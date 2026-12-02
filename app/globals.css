@@ -1987,6 +1987,15 @@ img {
   background: linear-gradient(180deg, #ffffff 0%, #f8fbff 100%);
 }
 
+.engineering-services-enhanced .matrix-card-heading {
+  font-family: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 21px;
+  font-weight: 800;
+  color: #0b1f3a;
+  line-height: 1.3;
+  margin-bottom: 4px;
+}
+
 .engineering-services-enhanced .matrix-card-text {
   font-family: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
   font-size: 18.5px;

@@ -14,7 +14,7 @@ export default function ProductEngineeringPage() {
 
       <main>
         <section
-          className="slide-matrix-section"
+          className="slide-matrix-section engineering-services-enhanced"
           id="product-design-development"
           style={{ minHeight: 'calc(100vh - 92px)', borderTop: 'none' }}
         >
@@ -22,14 +22,7 @@ export default function ProductEngineeringPage() {
             <h1 className="matrix-section-title">
               Product Design and Development
             </h1>
-            <Link
-              href="/"
-              style={{
-                fontSize: '14px',
-                fontWeight: 700,
-                color: '#165BBE',
-              }}
-            >
+            <Link href="/" className="es-back-link">
               &larr; Back to Home
             </Link>
           </div>
