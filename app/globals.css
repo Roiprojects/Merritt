@@ -818,7 +818,7 @@ img {
   position: absolute;
   top: 0;
   right: 0;
-  width: 42%;
+  width: 39%;
   height: 100%;
   pointer-events: none;
   z-index: 1;
@@ -828,16 +828,14 @@ img {
   -webkit-mask-image: linear-gradient(
     to right,
     transparent 0%,
-    rgba(0, 0, 0, 0.35) 14%,
-    rgba(0, 0, 0, 0.85) 28%,
-    #000000 42%
+    rgba(0, 0, 0, 0.45) 10%,
+    #000000 24%
   );
   mask-image: linear-gradient(
     to right,
     transparent 0%,
-    rgba(0, 0, 0, 0.35) 14%,
-    rgba(0, 0, 0, 0.85) 28%,
-    #000000 42%
+    rgba(0, 0, 0, 0.45) 10%,
+    #000000 24%
   );
 }
 
@@ -846,7 +844,7 @@ img {
   height: 100%;
   max-width: none;
   object-fit: cover;
-  object-position: right center;
+  object-position: 65% center;
 }
 
 /* Dark Navy Bottom Banner (#071D43) */
