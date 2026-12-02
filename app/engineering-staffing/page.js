@@ -18,10 +18,7 @@ export default function EngineeringStaffingPage() {
             ================================================================ */}
         <section className="staffing-hero">
           <div className="staffing-container">
-            <div className="staffing-top-nav reveal">
-              <span className="staffing-pill-eyebrow">
-                PEOPLE &bull; EXPERTISE &bull; OPPORTUNITY
-              </span>
+            <div className="staffing-top-nav reveal" style={{ justifyContent: 'flex-end' }}>
               <Link href="/" className="es-back-link">
                 &larr; Back to Home
               </Link>
@@ -40,15 +37,10 @@ export default function EngineeringStaffingPage() {
                   professionals with their ideal careers.
                 </p>
 
-                <div className="staffing-hero-badges">
-                  <div className="staffing-hero-badge">
-                    <span className="staffing-badge-dot" />
-                    Connecting people with stellar companies
-                  </div>
-                  <div className="staffing-hero-badge">
-                    <span className="staffing-badge-dot" />
-                    Connecting skilled professionals with their ideal careers
-                  </div>
+                <div style={{ marginBottom: '26px' }}>
+                  <span className="staffing-pill-eyebrow">
+                    PEOPLE &bull; EXPERTISE &bull; OPPORTUNITY
+                  </span>
                 </div>
 
                 <div className="staffing-hero-actions">
