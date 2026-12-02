@@ -142,7 +142,9 @@ export default function HomePage() {
         <section className="slide-solutions" id="our-solutions">
           <div className="section-eyebrow reveal">OUR SOLUTIONS</div>
           <h2 className="section-main-title reveal reveal-delay-1">
-            Deep engineering expertise. End-to-end capability.
+            Deep engineering expertise.
+            <br />
+            End-to-end capability.
           </h2>
           <p className="section-subtitle reveal reveal-delay-2">
             Skillful end-to-end product engineering and engineering services
@@ -160,6 +162,12 @@ export default function HomePage() {
                   <br />
                   Products
                 </span>
+                <span className="pill-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
+                    <circle cx="12" cy="12" r="3" />
+                    <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z" />
+                  </svg>
+                </span>
               </div>
               <div className="solution-pill reveal reveal-delay-1">
                 <span className="pill-number">02</span>
@@ -168,6 +176,14 @@ export default function HomePage() {
                   <br />
                   services
                 </span>
+                <span className="pill-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
+                    <path d="M4 14a8 8 0 0 1 16 0" />
+                    <path d="M2 14h20" />
+                    <path d="M12 6v4" />
+                    <path d="M6 14v2a6 6 0 0 0 12 0v-2" />
+                  </svg>
+                </span>
               </div>
               <div className="solution-pill reveal reveal-delay-2">
                 <span className="pill-number">03</span>
@@ -175,6 +191,15 @@ export default function HomePage() {
                   Material
                   <br />
                   Handling
+                </span>
+                <span className="pill-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
+                    <path d="M14 4v14h7" />
+                    <path d="M14 14h5v-4h-5" />
+                    <path d="M4 17h7v-5l-2-4H5v9z" />
+                    <circle cx="5.5" cy="18.5" r="1.5" />
+                    <circle cx="11" cy="18.5" r="1.5" />
+                  </svg>
                 </span>
               </div>
 
@@ -185,6 +210,14 @@ export default function HomePage() {
                   <br />
                   services
                 </span>
+                <span className="pill-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
+                    <rect x="2" y="3" width="20" height="14" rx="2" />
+                    <path d="M8 21h8M12 17v4" />
+                    <path d="M12 6.5l4 2.2v4.6L12 15.5l-4-2.2V8.7l4-2.2z" />
+                    <path d="M12 6.5v9M8 8.7l4 2.3 4-2.3" />
+                  </svg>
+                </span>
               </div>
               <div className="solution-pill reveal reveal-delay-1">
                 <span className="pill-number">05</span>
@@ -192,6 +225,13 @@ export default function HomePage() {
                   Structural
                   <br />
                   Engineering
+                </span>
+                <span className="pill-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
+                    <path d="M2 18h20" />
+                    <path d="M4 18V11l4-4h8l4 4v7" />
+                    <path d="M4 11h16M8 7l4 4 4-4M8 18l4-7 4 7" />
+                  </svg>
                 </span>
               </div>
               <div className="solution-pill reveal reveal-delay-2">
@@ -201,31 +241,58 @@ export default function HomePage() {
                   <br />
                   solutions
                 </span>
+                <span className="pill-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
+                    <path d="M12 3l4 2.3v4.4L12 12 8 9.7V5.3L12 3z" />
+                    <path d="M7.5 12l4 2.3v4.4L7.5 21l-4-2.3v-4.4L7.5 12z" />
+                    <path d="M16.5 12l4 2.3v4.4L16.5 21l-4-2.3v-4.4l4-2.3z" />
+                  </svg>
+                </span>
               </div>
 
-              {/* Row 3 has light blue fill matching Slide 3 */}
-              <div className="solution-pill pill-tinted reveal">
+              <div className="solution-pill reveal">
                 <span className="pill-number">07</span>
                 <span className="pill-label">
                   Embedded
                   <br />
                   Systems
                 </span>
+                <span className="pill-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
+                    <rect x="6" y="6" width="12" height="12" rx="2" />
+                    <rect x="9.5" y="9.5" width="5" height="5" />
+                    <path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4" />
+                  </svg>
+                </span>
               </div>
-              <div className="solution-pill pill-tinted reveal reveal-delay-1">
+              <div className="solution-pill reveal reveal-delay-1">
                 <span className="pill-number">08</span>
                 <span className="pill-label">
                   AI &amp;
                   <br />
                   Deep Learning
                 </span>
+                <span className="pill-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
+                    <rect x="6" y="6" width="12" height="12" rx="2" />
+                    <path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4" />
+                    <text x="12" y="14.2" textAnchor="middle" fontSize="6.5" fontWeight="700" fill="currentColor" stroke="none">AI</text>
+                  </svg>
+                </span>
               </div>
-              <div className="solution-pill pill-tinted reveal reveal-delay-2">
+              <div className="solution-pill reveal reveal-delay-2">
                 <span className="pill-number">09</span>
                 <span className="pill-label">
                   IoT
                   <br />
                   Image processing
+                </span>
+                <span className="pill-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
+                    <path d="M3 8l13-3 3 6-13 3-3-6z" />
+                    <path d="M18 9l3 2" />
+                    <path d="M6 13v5H3" />
+                  </svg>
                 </span>
               </div>
             </div>
