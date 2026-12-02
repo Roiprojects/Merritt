@@ -1920,24 +1920,11 @@ img {
 }
 
 .engineering-services-enhanced .matrix-top-bar {
-  align-items: flex-end;
+  align-items: center;
   gap: 24px;
-  padding-bottom: 22px;
+  padding-bottom: 18px;
   border-bottom: 2px solid #d6e4f7;
   margin-bottom: 40px;
-}
-
-.engineering-services-enhanced .es-eyebrow {
-  display: inline-block;
-  font-size: 12px;
-  font-weight: 800;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  color: #165bbe;
-  background-color: #e6f0fc;
-  padding: 5px 12px;
-  border-radius: 999px;
-  margin-bottom: 10px;
 }
 
 .engineering-services-enhanced .matrix-section-title {
@@ -1947,15 +1934,6 @@ img {
   letter-spacing: -0.02em;
   color: #0b1f3a;
   line-height: 1.15;
-}
-
-.engineering-services-enhanced .es-subtitle {
-  margin-top: 8px;
-  font-size: 17px;
-  font-weight: 500;
-  color: #364e6e;
-  line-height: 1.5;
-  max-width: 760px;
 }
 
 .engineering-services-enhanced .es-back-link {
