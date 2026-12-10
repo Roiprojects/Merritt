@@ -14,9 +14,11 @@ export default function ViewportScaler() {
         const headerH = Math.round(Math.min(Math.max(h * 0.095, 72), 92));
         const availH = Math.max(h - headerH, 480);
 
-        // Reference design frame: 1440px wide x 680px content height per slide
-        const rawZoom = Math.min(w / 1440, availH / 680);
-        const pageZoom = Math.min(Math.max(rawZoom, 0.85), 1.25);
+        // Reference design frame: 1440px wide x 760px content height per slide.
+        // Never zoom above 1.0 on larger desktops so nothing becomes oversized;
+        // scale down gently (min 0.78) on shorter laptop screens so every slide fits.
+        const rawZoom = Math.min(w / 1440, availH / 760);
+        const pageZoom = Math.min(Math.max(rawZoom, 0.78), 1.0);
 
         // Exact unzoomed section min-height so each slide fills 100% of the browser viewport
         const sectionMinH = Math.round(availH / pageZoom);
