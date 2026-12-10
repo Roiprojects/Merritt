@@ -636,38 +636,12 @@ img {
   z-index: 2;
 }
 
-@keyframes solutionsLineFlow {
-  0% {
-    background-position: 0% 50%;
-  }
-  100% {
-    background-position: 200% 50%;
-  }
-}
-
 .slide-solutions .section-eyebrow {
   font-size: clamp(34px, 3.4vw, 48px);
   font-weight: 800;
   letter-spacing: 0.03em;
   color: var(--blue-primary);
   margin-bottom: 12px;
-  padding-top: 16px;
-  position: relative;
-}
-
-.slide-solutions .section-eyebrow::before {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 72px;
-  height: 4px;
-  border-radius: 999px;
-  background: linear-gradient(90deg, #165bbe, #47b5ff, #165bbe);
-  background-size: 200% 100%;
-  animation:
-    accentExpand 0.9s cubic-bezier(0.22, 1, 0.36, 1) forwards,
-    solutionsLineFlow 2.8s linear infinite;
 }
 
 .slide-solutions .section-main-title {
