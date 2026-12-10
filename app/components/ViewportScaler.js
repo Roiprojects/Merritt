@@ -8,14 +8,24 @@ export default function ViewportScaler() {
       const w = window.innerWidth;
       const h = window.innerHeight;
       if (w >= 1024) {
-        const raw = Math.min(w / 1440, h / 840);
-        const clamped = Math.min(Math.max(raw, 0.74), 1.16);
+        // Keep typography crisp & readable across all laptops/desktops (never tiny or oversized)
+        const textRatio = Math.min(w / 1440, h / 840);
+        const vpScale = Math.min(Math.max(textRatio, 0.94), 1.05);
+
+        // Scale vertical spacing & padding smoothly to fit any display height
+        const spaceScale = Math.min(Math.max(h / 860, 0.68), 1.08);
+
         document.documentElement.style.setProperty(
           '--vp-scale',
-          clamped.toFixed(4)
+          vpScale.toFixed(4)
+        );
+        document.documentElement.style.setProperty(
+          '--space-scale',
+          spaceScale.toFixed(4)
         );
       } else {
         document.documentElement.style.setProperty('--vp-scale', '1');
+        document.documentElement.style.setProperty('--space-scale', '1');
       }
     };
 
