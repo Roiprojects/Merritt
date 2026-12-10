@@ -1,5 +1,6 @@
 import './globals.css';
 import ScrollRevealObserver from './components/ScrollRevealObserver';
+import ViewportScaler from './components/ViewportScaler';
 
 export const metadata = {
   title: 'Merritt Innovative Engineering × Concur Engineering',
@@ -23,6 +24,7 @@ export default function RootLayout({ children }) {
         />
       </head>
       <body>
+        <ViewportScaler />
         <ScrollRevealObserver />
         {children}
       </body>
