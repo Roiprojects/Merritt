@@ -3031,7 +3031,7 @@ img {
   main {
     zoom: var(--page-zoom);
   }
-  .slide-hero,
+  .hero-section,
   .slide-who-we-are,
   .slide-solutions,
   .slide-how-we-work,
@@ -3055,9 +3055,16 @@ img {
     flex-direction: column;
     justify-content: center;
   }
-  .slide-hero {
-    padding-top: 32px;
-    padding-bottom: 40px;
+  .hero-section {
+    padding-top: 28px;
+    padding-bottom: 36px;
+    justify-content: space-between;
+  }
+  .hero-section .hero-headline-box {
+    margin-top: 40px;
+  }
+  .hero-section .hero-bottom-tagline {
+    margin-top: 28px;
   }
   .slide-who-we-are {
     padding-top: 44px;
