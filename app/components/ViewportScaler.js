@@ -7,25 +7,27 @@ export default function ViewportScaler() {
     const updateScale = () => {
       const w = window.innerWidth;
       const h = window.innerHeight;
+      const root = document.documentElement;
+
       if (w >= 1024) {
-        // Keep typography crisp & readable across all laptops/desktops (never tiny or oversized)
-        const textRatio = Math.min(w / 1440, h / 840);
-        const vpScale = Math.min(Math.max(textRatio, 0.94), 1.05);
+        // Header height scales gently between 72px (compact laptops) and 92px (large desktops)
+        const headerH = Math.round(Math.min(Math.max(h * 0.095, 72), 92));
+        const availH = Math.max(h - headerH, 480);
 
-        // Scale vertical spacing & padding smoothly to fit any display height
-        const spaceScale = Math.min(Math.max(h / 860, 0.68), 1.08);
+        // Reference design frame: 1440px wide x 680px content height per slide
+        const rawZoom = Math.min(w / 1440, availH / 680);
+        const pageZoom = Math.min(Math.max(rawZoom, 0.85), 1.25);
 
-        document.documentElement.style.setProperty(
-          '--vp-scale',
-          vpScale.toFixed(4)
-        );
-        document.documentElement.style.setProperty(
-          '--space-scale',
-          spaceScale.toFixed(4)
-        );
+        // Exact unzoomed section min-height so each slide fills 100% of the browser viewport
+        const sectionMinH = Math.round(availH / pageZoom);
+
+        root.style.setProperty('--header-h', `${headerH}px`);
+        root.style.setProperty('--page-zoom', pageZoom.toFixed(4));
+        root.style.setProperty('--section-min-h', `${sectionMinH}px`);
       } else {
-        document.documentElement.style.setProperty('--vp-scale', '1');
-        document.documentElement.style.setProperty('--space-scale', '1');
+        root.style.setProperty('--header-h', '76px');
+        root.style.setProperty('--page-zoom', '1');
+        root.style.setProperty('--section-min-h', 'auto');
       }
     };
 

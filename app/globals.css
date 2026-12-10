@@ -46,8 +46,9 @@
   --font-serif: 'Times New Roman', Times, Georgia, serif;
   --font-heavy: 'Archivo Black', 'Arial Black', 'Inter', sans-serif;
   --font-verdana: 'Outfit', Verdana, Geneva, sans-serif;
-  --vp-scale: 1;
-  --space-scale: 1;
+  --header-h: 88px;
+  --page-zoom: 1;
+  --section-min-h: calc(100vh - 88px);
 }
 
 * {
@@ -3015,26 +3016,20 @@ img {
   }
 }
 
-/* Universal dynamic aspect-ratio scaling for ANY laptop or desktop display */
+/* Universal dynamic aspect-ratio scaling for ANY laptop, MacBook, or desktop display */
 @media (min-width: 1024px) {
   html {
-    scroll-padding-top: calc(84px * var(--space-scale));
+    scroll-padding-top: var(--header-h);
   }
   .top-header {
-    height: calc(84px * var(--space-scale));
-    min-height: 68px;
-    padding-left: max(3.2vw, calc((100vw - 1440px) / 2));
-    padding-right: max(3.2vw, calc((100vw - 1440px) / 2));
+    height: var(--header-h);
   }
   .logo-merritt,
   .logo-concur {
-    height: clamp(48px, calc(62px * var(--space-scale)), 66px);
+    height: clamp(48px, calc(var(--header-h) * 0.7), 66px);
   }
-  .top-nav-links {
-    gap: calc(36px * var(--vp-scale));
-  }
-  .top-nav-links a {
-    font-size: calc(18px * var(--vp-scale));
+  main {
+    zoom: var(--page-zoom);
   }
   .slide-hero,
   .slide-who-we-are,
@@ -3045,158 +3040,20 @@ img {
   .slide-quality,
   .slide-contact,
   .slide-matrix-section {
-    padding-left: max(4.5vw, calc((100vw - 1440px) / 2));
-    padding-right: max(4.5vw, calc((100vw - 1440px) / 2));
+    min-height: var(--section-min-h);
+    padding-left: max(4.8vw, calc((100% - 1440px) / 2));
+    padding-right: max(4.8vw, calc((100% - 1440px) / 2));
   }
-  .slide-hero {
-    min-height: calc(100vh - max(68px, calc(84px * var(--space-scale))));
-    padding-top: calc(34px * var(--space-scale));
-    padding-bottom: calc(42px * var(--space-scale));
-  }
-  .hero-headline-box {
-    margin-top: calc(44px * var(--space-scale));
-  }
-  .hero-headline {
-    font-size: calc(74px * var(--vp-scale));
-  }
-  .hero-subline {
-    font-size: calc(23px * var(--vp-scale));
-  }
-  .slide-who-we-are {
-    min-height: calc(100vh - max(68px, calc(84px * var(--space-scale))));
-    padding-top: calc(56px * var(--space-scale));
-    padding-bottom: calc(56px * var(--space-scale));
-  }
-  .who-main-heading {
-    font-size: calc(50px * var(--vp-scale));
-  }
-  .who-body-para {
-    font-size: calc(18px * var(--vp-scale));
-  }
-  .slide-solutions {
-    min-height: calc(100vh - max(68px, calc(84px * var(--space-scale))));
-    padding-top: calc(34px * var(--space-scale));
-    padding-bottom: calc(38px * var(--space-scale));
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-  }
-  .slide-solutions .section-eyebrow {
-    font-size: calc(40px * var(--vp-scale));
-    margin-bottom: calc(8px * var(--space-scale));
-  }
-  .slide-solutions .section-main-title {
-    font-size: calc(40px * var(--vp-scale));
-    margin-bottom: calc(10px * var(--space-scale));
-  }
-  .slide-solutions .section-subtitle {
-    font-size: calc(18.5px * var(--vp-scale));
-    margin-bottom: calc(24px * var(--space-scale));
-  }
-  .solutions-middle-layout {
-    margin-bottom: calc(28px * var(--space-scale));
-  }
-  .solutions-pills-grid {
-    gap: calc(13px * var(--space-scale)) calc(16px * var(--vp-scale));
-  }
-  .solution-pill {
-    padding: calc(15px * var(--space-scale)) calc(16px * var(--vp-scale));
-    min-height: calc(76px * var(--space-scale));
-    gap: calc(12px * var(--vp-scale));
-  }
-  .pill-number {
-    font-size: calc(15.5px * var(--vp-scale));
-  }
-  .pill-label {
-    font-size: calc(16.5px * var(--vp-scale));
-  }
-  .solutions-stats-banner {
-    padding: calc(20px * var(--space-scale)) calc(26px * var(--vp-scale));
-  }
-  .banner-stat-item {
-    padding: calc(6px * var(--space-scale)) calc(18px * var(--vp-scale));
-    gap: calc(14px * var(--vp-scale));
-  }
-  .banner-stat-highlight {
-    font-size: calc(35px * var(--vp-scale));
-  }
-  .banner-stat-text {
-    font-size: calc(16px * var(--vp-scale));
-    line-height: 1.35;
-  }
-  .slide-how-we-work {
-    min-height: calc(100vh - max(68px, calc(84px * var(--space-scale))));
-    padding-top: calc(40px * var(--space-scale));
-    padding-bottom: calc(40px * var(--space-scale));
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-  }
-  .pillars-grid {
-    margin-top: calc(28px * var(--space-scale));
-    margin-bottom: calc(34px * var(--space-scale));
-    gap: calc(20px * var(--vp-scale));
-  }
-  .pillar-card {
-    padding: calc(26px * var(--space-scale)) calc(22px * var(--vp-scale));
-    min-height: calc(300px * var(--space-scale));
-  }
-  .pillar-heading {
-    font-size: calc(23px * var(--vp-scale));
-    min-height: auto;
-    margin-bottom: calc(18px * var(--space-scale));
-  }
-  .pillar-list {
-    gap: calc(13px * var(--space-scale));
-  }
-  .pillar-list li {
-    font-size: calc(16px * var(--vp-scale));
-  }
-  .slide-outcomes {
-    min-height: calc(100vh - max(68px, calc(84px * var(--space-scale))));
-    padding-top: calc(40px * var(--space-scale));
-    padding-bottom: calc(40px * var(--space-scale));
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-  }
-  .slide-leadership {
-    min-height: calc(100vh - max(68px, calc(84px * var(--space-scale))));
-    padding-top: calc(40px * var(--space-scale));
-    padding-bottom: calc(40px * var(--space-scale));
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-  }
-  .leadership-right-panel {
-    margin-top: calc(-170px * var(--space-scale));
-    padding: calc(180px * var(--space-scale)) calc(24px * var(--vp-scale)) calc(32px * var(--space-scale)) calc(24px * var(--vp-scale));
-  }
-  .lead-stat-card {
-    padding: calc(22px * var(--space-scale)) calc(20px * var(--vp-scale));
-  }
-  .lead-stat-num {
-    font-size: calc(46px * var(--vp-scale));
-    margin-bottom: calc(8px * var(--space-scale));
-  }
-  .lead-stat-label {
-    font-size: calc(17.5px * var(--vp-scale));
-  }
+  .slide-who-we-are,
+  .slide-solutions,
+  .slide-how-we-work,
+  .slide-outcomes,
+  .slide-leadership,
   .slide-quality,
-  .slide-contact,
-  .slide-matrix-section {
-    min-height: calc(100vh - max(68px, calc(84px * var(--space-scale))));
-    padding-top: calc(42px * var(--space-scale));
-    padding-bottom: calc(46px * var(--space-scale));
+  .slide-contact {
     display: flex;
     flex-direction: column;
     justify-content: center;
-  }
-  .staffing-hero {
-    padding: calc(20px * var(--space-scale)) 0 calc(28px * var(--space-scale)) 0;
-  }
-  .staffing-section {
-    padding: calc(42px * var(--space-scale)) 0;
   }
 }
 
