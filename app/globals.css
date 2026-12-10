@@ -46,9 +46,6 @@
   --font-serif: 'Times New Roman', Times, Georgia, serif;
   --font-heavy: 'Archivo Black', 'Arial Black', 'Inter', sans-serif;
   --font-verdana: 'Outfit', Verdana, Geneva, sans-serif;
-  --header-h: 88px;
-  --page-zoom: 1;
-  --section-min-h: calc(100vh - 88px);
 }
 
 * {
@@ -3013,94 +3010,6 @@ img {
   }
   .banner-stat-item:nth-child(2) {
     border-right: none;
-  }
-}
-
-/* Universal dynamic aspect-ratio scaling for ANY laptop, MacBook, or desktop display */
-@media (min-width: 1024px) {
-  html {
-    scroll-padding-top: var(--header-h);
-  }
-  .top-header {
-    height: var(--header-h);
-  }
-  .logo-merritt,
-  .logo-concur {
-    height: clamp(48px, calc(var(--header-h) * 0.7), 66px);
-  }
-  main {
-    zoom: var(--page-zoom);
-  }
-  .hero-section,
-  .slide-who-we-are,
-  .slide-solutions,
-  .slide-how-we-work,
-  .slide-outcomes,
-  .slide-leadership,
-  .slide-quality,
-  .slide-contact,
-  .slide-matrix-section {
-    min-height: var(--section-min-h);
-    padding-left: max(4.8vw, calc((100% - 1440px) / 2));
-    padding-right: max(4.8vw, calc((100% - 1440px) / 2));
-  }
-  .slide-who-we-are,
-  .slide-solutions,
-  .slide-how-we-work,
-  .slide-outcomes,
-  .slide-leadership,
-  .slide-quality,
-  .slide-contact {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-  }
-  .hero-section {
-    padding-top: 28px;
-    padding-bottom: 36px;
-    justify-content: space-between;
-  }
-  .hero-section .hero-headline-box {
-    margin-top: 40px;
-  }
-  .hero-section .hero-bottom-tagline {
-    margin-top: 28px;
-  }
-  .slide-who-we-are {
-    padding-top: 44px;
-    padding-bottom: 44px;
-  }
-  .slide-how-we-work {
-    padding-top: 42px;
-    padding-bottom: 42px;
-  }
-  .slide-how-we-work .pillars-grid {
-    margin-top: 26px;
-    margin-bottom: 32px;
-  }
-  .slide-how-we-work .pillar-card {
-    min-height: 290px;
-    padding: 26px 22px;
-  }
-  .slide-outcomes {
-    padding-top: 42px;
-    padding-bottom: 42px;
-  }
-  .slide-leadership {
-    padding-top: 40px;
-    padding-bottom: 40px;
-  }
-  .slide-leadership .leadership-body-grid {
-    min-height: 460px;
-  }
-  .slide-leadership .leadership-right-panel {
-    margin-top: -155px;
-    padding: 165px 24px 28px 24px;
-  }
-  .slide-quality,
-  .slide-contact {
-    padding-top: 42px;
-    padding-bottom: 42px;
   }
 }
 
