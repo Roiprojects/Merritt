@@ -3055,6 +3055,46 @@ img {
     flex-direction: column;
     justify-content: center;
   }
+  .slide-hero {
+    padding-top: 32px;
+    padding-bottom: 40px;
+  }
+  .slide-who-we-are {
+    padding-top: 44px;
+    padding-bottom: 44px;
+  }
+  .slide-how-we-work {
+    padding-top: 42px;
+    padding-bottom: 42px;
+  }
+  .slide-how-we-work .pillars-grid {
+    margin-top: 26px;
+    margin-bottom: 32px;
+  }
+  .slide-how-we-work .pillar-card {
+    min-height: 290px;
+    padding: 26px 22px;
+  }
+  .slide-outcomes {
+    padding-top: 42px;
+    padding-bottom: 42px;
+  }
+  .slide-leadership {
+    padding-top: 40px;
+    padding-bottom: 40px;
+  }
+  .slide-leadership .leadership-body-grid {
+    min-height: 460px;
+  }
+  .slide-leadership .leadership-right-panel {
+    margin-top: -155px;
+    padding: 165px 24px 28px 24px;
+  }
+  .slide-quality,
+  .slide-contact {
+    padding-top: 42px;
+    padding-bottom: 42px;
+  }
 }
 
 @media (max-width: 1100px) {
