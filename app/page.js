@@ -60,8 +60,7 @@ export default function HomePage() {
                 onClick={toggleLeftMenu}
                 aria-expanded={leftMenuOpen}
               >
-                <div>MENU</div>
-                <div>OUR SOLUTIONS</div>
+                <div>TRAILBLAZER TRACKS</div>
               </button>
               <div
                 className={`left-nav-dropdown ${leftMenuOpen ? 'open' : ''}`}
