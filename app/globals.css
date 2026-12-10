@@ -3126,8 +3126,11 @@ img {
   }
   .slide-how-we-work {
     min-height: calc(100vh - max(68px, calc(84px * var(--space-scale))));
-    padding-top: calc(48px * var(--space-scale));
-    padding-bottom: calc(48px * var(--space-scale));
+    padding-top: calc(40px * var(--space-scale));
+    padding-bottom: calc(40px * var(--space-scale));
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
   }
   .pillars-grid {
     margin-top: calc(28px * var(--space-scale));
@@ -3151,13 +3154,19 @@ img {
   }
   .slide-outcomes {
     min-height: calc(100vh - max(68px, calc(84px * var(--space-scale))));
-    padding-top: calc(48px * var(--space-scale));
-    padding-bottom: calc(48px * var(--space-scale));
+    padding-top: calc(40px * var(--space-scale));
+    padding-bottom: calc(40px * var(--space-scale));
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
   }
   .slide-leadership {
     min-height: calc(100vh - max(68px, calc(84px * var(--space-scale))));
-    padding-top: calc(48px * var(--space-scale));
-    padding-bottom: calc(48px * var(--space-scale));
+    padding-top: calc(40px * var(--space-scale));
+    padding-bottom: calc(40px * var(--space-scale));
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
   }
   .leadership-right-panel {
     margin-top: calc(-170px * var(--space-scale));
@@ -3176,8 +3185,12 @@ img {
   .slide-quality,
   .slide-contact,
   .slide-matrix-section {
-    padding-top: calc(48px * var(--space-scale));
-    padding-bottom: calc(52px * var(--space-scale));
+    min-height: calc(100vh - max(68px, calc(84px * var(--space-scale))));
+    padding-top: calc(42px * var(--space-scale));
+    padding-bottom: calc(46px * var(--space-scale));
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
   }
   .staffing-hero {
     padding: calc(20px * var(--space-scale)) 0 calc(28px * var(--space-scale)) 0;
