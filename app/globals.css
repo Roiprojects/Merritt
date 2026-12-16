@@ -3245,7 +3245,7 @@ img {
     font-size: clamp(13.5px, 1.1vw, 15px);
     line-height: 1.38;
   }
-  .target-focus-img {
+  .exclusive-focus-icon {
     width: 48px;
     height: 48px;
   }
