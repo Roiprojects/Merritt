@@ -506,7 +506,7 @@ export default function HomePage() {
             <div className="leadership-left-col reveal">
               <div className="exclusive-focus-box">
                 <img
-                  src="/assets/target-focus.png?v=2"
+                  src="/assets/target-focus.png?v=3"
                   alt="Focus Icon"
                   className="exclusive-focus-icon"
                 />
@@ -517,7 +517,7 @@ export default function HomePage() {
                 </div>
               </div>
               <img
-                src="/assets/image9.png"
+                src="/assets/image9.png?v=3"
                 alt="Engineering Leadership Profile"
                 className="leadership-brain-img"
               />
