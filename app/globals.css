@@ -56,7 +56,7 @@
 
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: 92px;
+  scroll-padding-top: 108px;
   font-family: var(--font-body);
   color: var(--text-heading-navy);
   background-color: var(--bg-white);
@@ -290,7 +290,7 @@ img {
 .hero-section {
   position: relative;
   width: 100%;
-  min-height: calc(100vh - 92px);
+  min-height: calc(100vh - 108px);
   background-image: url('/assets/image2.png');
   background-size: cover;
   background-position: center center;
@@ -527,7 +527,7 @@ img {
 .slide-who-we-are {
   position: relative;
   width: 100%;
-  min-height: 92vh;
+  min-height: calc(100vh - 108px);
   background-color: #020814;
   color: var(--text-white);
   padding: 56px 4.2vw 64px 4.2vw;
@@ -2899,8 +2899,8 @@ img {
     margin-top: 34px;
   }
   .slide-who-we-are {
-    min-height: auto;
-    padding: 64px 4vw;
+    min-height: calc(100vh - 108px);
+    padding: 48px 4vw 52px 4vw;
   }
   .slide-solutions {
     padding: 36px 4vw 48px 4vw;
