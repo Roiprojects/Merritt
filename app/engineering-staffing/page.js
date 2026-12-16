@@ -72,7 +72,9 @@ export default function EngineeringStaffingPage() {
                   rigorous candidate assessment process.
                 </p>
                 <p className="staffing-highlight-line">
-                  The right people. The right skills. The right fit.
+                  <span className="highlight-phrase">THE RIGHT PEOPLE.</span>
+                  <span className="highlight-phrase">THE RIGHT SKILLS.</span>
+                  <span className="highlight-phrase">THE RIGHT FIT.</span>
                 </p>
               </div>
               <img
