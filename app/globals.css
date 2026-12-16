@@ -2878,6 +2878,10 @@ img {
    RESPONSIVE BREAKPOINTS (GLOBAL DEVICE COMPATIBILITY)
    ========================================================================== */
 @media (min-width: 1024px) {
+  html {
+    scroll-snap-type: y mandatory;
+    scroll-padding-top: 108px;
+  }
   .hero-section,
   .slide-who-we-are,
   .slide-solutions,
@@ -2886,12 +2890,18 @@ img {
   .slide-leadership,
   .slide-quality,
   .slide-contact,
-  .slide-matrix-section {
+  .slide-matrix-section,
+  .staffing-hero,
+  .staffing-section {
     min-height: calc(100vh - 108px);
     min-height: calc(100dvh - 108px);
     scroll-snap-align: start;
     display: flex;
     flex-direction: column;
+  }
+  .staffing-hero,
+  .staffing-section {
+    justify-content: center;
   }
   .hero-section,
   .slide-who-we-are {
@@ -3056,6 +3066,9 @@ img {
 }
 
 @media (max-width: 1100px) {
+  html {
+    scroll-snap-type: y proximity;
+  }
   .hero-section,
   .slide-who-we-are,
   .slide-solutions,
