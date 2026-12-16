@@ -1618,9 +1618,8 @@ img {
   width: 150px;
   height: 170px;
   object-fit: contain;
-  background: var(--bg-white);
-  border-radius: 14px;
-  padding: 10px;
+  background: transparent;
+  padding: 0;
   margin-bottom: 22px;
 }
 

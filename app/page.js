@@ -664,7 +664,7 @@ export default function HomePage() {
                 CERTIFICATIONS &amp; PROCESSES
               </h3>
               <img
-                src="/assets/image11.png"
+                src="/assets/image11.png?v=2"
                 alt="Quality Q Emblem"
                 className="metallic-q-img"
               />
