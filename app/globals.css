@@ -3224,9 +3224,32 @@ img {
   letter-spacing: 0.06em;
 }
 
-/* 04. ASSESSMENT & TRAINING — Single-viewport compact fit */
+/* 04. ASSESSMENT & TRAINING — Deep Navy Master Theme + Single-Viewport Fit */
 #assessment-training.staffing-section {
-  padding: 16px 0 18px 0;
+  position: relative;
+  padding: 20px 0 18px 0;
+  background:
+    linear-gradient(135deg, #04193b 0%, #072654 55%, #051c42 100%);
+  border-bottom: 1.5px solid rgba(91, 164, 226, 0.25);
+  overflow: hidden;
+}
+
+#assessment-training.staffing-section::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 38%;
+  height: 55%;
+  background:
+    linear-gradient(215deg, rgba(22, 91, 190, 0.42) 0%, rgba(14, 165, 233, 0.14) 45%, transparent 62%);
+  clip-path: polygon(35% 0, 100% 0, 100% 100%, 0 42%);
+  pointer-events: none;
+}
+
+#assessment-training .staffing-container {
+  position: relative;
+  z-index: 2;
 }
 
 #assessment-training .staffing-section-header {
@@ -3234,21 +3257,32 @@ img {
 }
 
 #assessment-training .staffing-eyebrow {
-  margin-bottom: 6px;
+  background: transparent;
+  color: #ffffff;
+  border: 1.5px solid rgba(255, 255, 255, 0.72);
+  padding: 5px 16px;
+  font-size: 12.5px;
+  margin-bottom: 8px;
 }
 
 #assessment-training .staffing-heading {
-  font-size: clamp(24px, 2.3vw, 32px);
+  font-size: clamp(24px, 2.4vw, 33px);
+  color: #ffffff;
   margin-bottom: 4px;
 }
 
 #assessment-training .staffing-subtitle {
   font-size: 16px;
+  color: rgba(255, 255, 255, 0.88);
   line-height: 1.4;
 }
 
 #assessment-training .staffing-corner-logo {
-  height: 60px;
+  height: 58px;
+  background: #ffffff;
+  padding: 5px 8px;
+  border-radius: 4px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
 }
 
 #assessment-training .staffing-cards-2 {
@@ -3256,43 +3290,83 @@ img {
 }
 
 #assessment-training .staffing-track-card {
-  padding: 16px 20px;
+  background: rgba(6, 30, 68, 0.55);
+  border: 1.5px solid rgba(255, 255, 255, 0.85);
+  border-top: 1.5px solid rgba(255, 255, 255, 0.85);
+  border-radius: 14px;
+  padding: 18px 22px;
+  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.22);
+  transition:
+    transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.35s ease,
+    border-color 0.35s ease,
+    background-color 0.35s ease;
+}
+
+#assessment-training .staffing-track-card:first-child:hover {
+  transform: translateY(-4px);
+  background: rgba(8, 38, 84, 0.75);
+  border-color: #38bdf8;
+  box-shadow: 0 18px 40px rgba(56, 189, 248, 0.18);
+}
+
+#assessment-training .staffing-track-card:last-child:hover {
+  transform: translateY(-4px);
+  background: rgba(8, 38, 84, 0.75);
+  border-color: #34d399;
+  box-shadow: 0 18px 40px rgba(52, 211, 153, 0.18);
 }
 
 #assessment-training .staffing-track-header {
-  padding-bottom: 10px;
+  border-bottom: none;
+  padding-bottom: 0;
   margin-bottom: 10px;
 }
 
 #assessment-training .staffing-track-badge {
-  margin-bottom: 6px;
-  padding: 4px 10px;
-  font-size: 11px;
+  background: transparent;
+  color: rgba(255, 255, 255, 0.92);
+  padding: 0;
+  border-radius: 0;
+  margin-bottom: 4px;
+  font-size: 12.5px;
+  letter-spacing: 0.1em;
 }
 
 #assessment-training .staffing-track-sub {
-  font-size: 19px;
+  font-size: 20px;
+  color: #ffffff;
 }
 
 #assessment-training .staffing-track-block + .staffing-track-block {
   margin-top: 10px;
   padding-top: 10px;
+  border-top: 1px solid rgba(255, 255, 255, 0.16);
 }
 
-#assessment-training .staffing-track-block-title {
+#assessment-training .staffing-track-card:first-child .staffing-track-block-title {
+  color: #22d3ee;
+  font-size: 16.5px;
+  margin-bottom: 4px;
+}
+
+#assessment-training .staffing-track-card:last-child .staffing-track-block-title {
+  color: #34d399;
   font-size: 16.5px;
   margin-bottom: 4px;
 }
 
 #assessment-training .staffing-track-block-lead {
   font-size: 14.5px;
+  color: rgba(255, 255, 255, 0.94);
   margin-bottom: 6px;
-  line-height: 1.35;
+  line-height: 1.38;
 }
 
 #assessment-training .staffing-card-text {
   font-size: 14.5px;
-  line-height: 1.42;
+  color: rgba(255, 255, 255, 0.88);
+  line-height: 1.44;
 }
 
 #assessment-training .staffing-bullet-list {
@@ -3303,12 +3377,37 @@ img {
 
 #assessment-training .staffing-bullet-list li {
   font-size: 14px;
+  color: rgba(255, 255, 255, 0.92);
   line-height: 1.35;
 }
 
+#assessment-training .staffing-bullet-list li::before {
+  color: #22d3ee;
+  transition: transform 0.25s ease;
+}
+
+#assessment-training .staffing-track-card:first-child:hover .staffing-bullet-list li::before {
+  transform: scale(1.25);
+}
+
 #assessment-training .staffing-outcome-strip {
-  margin-top: 14px;
-  padding: 12px 18px;
+  margin-top: 16px;
+  padding: 14px 12px 4px 12px;
+  background-color: transparent;
+  border-radius: 0;
+  border-top: 1.5px solid rgba(255, 255, 255, 0.72);
+  color: #ffffff;
+  font-size: 14.5px;
+  letter-spacing: 0.08em;
+}
+
+#assessment-training .staffing-outcome-strip span {
+  transition: color 0.25s ease, transform 0.25s ease;
+}
+
+#assessment-training .staffing-outcome-strip span:hover {
+  color: #38bdf8;
+  transform: translateY(-2px);
 }
 
 .staffing-model-header {
