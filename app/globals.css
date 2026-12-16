@@ -2714,11 +2714,18 @@ img {
   animation: phraseGradientFlow 1.8s ease infinite;
 }
 
+#our-approach .staffing-cards-3 {
+  background: linear-gradient(135deg, #0d2d5e 0%, #165bbe 100%);
+  padding: 28px;
+  border-radius: 22px;
+  box-shadow: 0 20px 44px rgba(13, 45, 94, 0.18);
+}
+
 #our-approach .staffing-card {
-  background: linear-gradient(155deg, #eaf2ff 0%, #d8e7fe 100%);
-  border: 1.5px solid #b8d3f8;
-  border-top: 4px solid #165bbe;
-  box-shadow: 0 14px 32px rgba(22, 91, 190, 0.1);
+  background: linear-gradient(155deg, #ffffff 0%, #eef5ff 100%);
+  border: 1.5px solid rgba(255, 255, 255, 0.85);
+  border-top: 4px solid #38bdf8;
+  box-shadow: 0 14px 32px rgba(7, 29, 67, 0.22);
   transition:
     transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
     box-shadow 0.35s ease,
@@ -2728,13 +2735,13 @@ img {
 
 #our-approach .staffing-card:hover {
   transform: translateY(-6px);
-  background: linear-gradient(155deg, #f2f7ff 0%, #e1eeff 100%);
-  border-color: #165bbe;
-  box-shadow: 0 20px 42px rgba(22, 91, 190, 0.18);
+  background: #ffffff;
+  border-color: #ffffff;
+  box-shadow: 0 22px 46px rgba(7, 29, 67, 0.32);
 }
 
 #our-approach .staffing-card-num {
-  background-color: #ffffff;
+  background-color: #e8f1fe;
   box-shadow: 0 4px 12px rgba(22, 91, 190, 0.12);
 }
 
