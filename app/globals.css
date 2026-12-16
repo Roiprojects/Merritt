@@ -3168,19 +3168,19 @@ img {
     line-height: 1.35;
   }
   .slide-leadership {
-    padding-top: 28px;
-    padding-bottom: 14px;
+    padding-top: 34px;
+    padding-bottom: 18px;
   }
   .leadership-header {
-    margin-top: 6px;
+    margin-top: 8px;
     margin-bottom: 16px;
   }
   .leadership-title {
-    font-size: clamp(28px, 2.7vw, 38px);
+    font-size: clamp(30px, 2.9vw, 40px);
     margin-bottom: 6px;
   }
   .leadership-subtitle {
-    font-size: clamp(15px, 1.25vw, 17.5px);
+    font-size: clamp(16px, 1.35vw, 18.5px);
     font-weight: 500;
   }
   .leadership-center-col {
@@ -3207,24 +3207,36 @@ img {
     font-size: 18px;
   }
   .leadership-brain-img {
-    max-height: 185px;
+    max-height: 180px;
     max-width: 240px;
     mix-blend-mode: multiply;
   }
   .leadership-right-panel {
-    margin-top: -54px;
-    padding: 68px 18px 16px 18px;
-    gap: 10px;
-    justify-content: center;
+    margin-top: -18px;
+    padding: 20px 18px;
+    gap: 14px;
+    justify-content: space-between;
+    background-size: 42% auto, 100% 100%;
+    background-position: right 8px top 8px, center center;
   }
   .leadership-right-panel .lead-stat-card {
-    padding: 8px 12px;
+    flex: 1;
+    padding: 14px 16px;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.78);
+    border: 1.5px solid rgba(22, 91, 190, 0.16);
+    border-left: 4px solid var(--blue-primary);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
   }
   .leadership-right-panel .lead-stat-num {
-    font-size: 26px;
+    font-size: clamp(28px, 2.5vw, 36px);
+    margin-bottom: 6px;
   }
   .leadership-right-panel .lead-stat-label {
-    font-size: 13px;
+    font-size: clamp(13.5px, 1.1vw, 15px);
+    line-height: 1.38;
   }
   .quality-top-heading {
     font-size: 26px;
