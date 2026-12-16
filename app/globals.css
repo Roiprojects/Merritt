@@ -56,7 +56,7 @@
 
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: 108px;
+  scroll-padding-top: 92px;
   scroll-snap-type: y proximity;
   font-family: var(--font-body);
   color: var(--text-heading-navy);
@@ -140,7 +140,7 @@ img {
 .top-header {
   width: 100%;
   background: var(--bg-white);
-  height: 108px;
+  height: 92px;
   padding: 0 3.2vw;
   display: flex;
   align-items: center;
@@ -161,20 +161,20 @@ img {
 .brand-logos {
   display: flex;
   align-items: center;
-  justify-content: flex-start;
-  width: auto;
+  justify-content: center;
+  width: 248px;
   gap: 28px;
 }
 
 .logo-merritt {
-  height: 94px;
+  height: 74px;
   width: auto;
   object-fit: contain;
   transition: transform 0.25s ease;
 }
 
 .logo-concur {
-  height: 90px;
+  height: 76px;
   width: auto;
   object-fit: contain;
   transition: transform 0.25s ease;
@@ -291,7 +291,7 @@ img {
 .hero-section {
   position: relative;
   width: 100%;
-  min-height: calc(100vh - 108px);
+  min-height: calc(100vh - 92px);
   background-image: url('/assets/image2.png');
   background-size: cover;
   background-position: center center;
@@ -528,7 +528,7 @@ img {
 .slide-who-we-are {
   position: relative;
   width: 100%;
-  min-height: calc(100vh - 108px);
+  min-height: calc(100vh - 92px);
   background-color: #020814;
   color: var(--text-white);
   padding: 56px 4.2vw 64px 4.2vw;
@@ -2880,7 +2880,7 @@ img {
 @media (min-width: 1024px) {
   html {
     scroll-snap-type: y mandatory;
-    scroll-padding-top: 108px;
+    scroll-padding-top: 92px;
   }
   .hero-section,
   .slide-who-we-are,
@@ -2893,8 +2893,8 @@ img {
   .slide-matrix-section,
   .staffing-hero,
   .staffing-section {
-    min-height: calc(100vh - 108px);
-    min-height: calc(100dvh - 108px);
+    min-height: calc(100vh - 92px);
+    min-height: calc(100dvh - 92px);
     scroll-snap-align: start;
     display: flex;
     flex-direction: column;
@@ -2951,7 +2951,7 @@ img {
     margin-top: 34px;
   }
   .slide-who-we-are {
-    min-height: calc(100vh - 108px);
+    min-height: calc(100vh - 92px);
     padding: 48px 4vw 52px 4vw;
   }
   .slide-solutions {
@@ -3092,8 +3092,8 @@ img {
   .slide-quality,
   .slide-contact,
   .slide-matrix-section {
-    min-height: calc(100vh - 108px);
-    min-height: calc(100dvh - 108px);
+    min-height: calc(100vh - 92px);
+    min-height: calc(100dvh - 92px);
     scroll-snap-align: start;
     display: flex;
     flex-direction: column;
@@ -3177,7 +3177,7 @@ img {
     gap: 12px;
   }
   .logo-merritt, .logo-concur {
-    height: 64px;
+    height: 48px;
   }
   .top-nav-links {
     gap: 18px;
