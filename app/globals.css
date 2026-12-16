@@ -1666,7 +1666,7 @@ img {
 .contact-main-title {
   font-size: clamp(36px, 3.6vw, 48px);
   font-weight: 800;
-  color: var(--text-black);
+  color: var(--blue-primary);
   margin-bottom: 10px;
 }
 
