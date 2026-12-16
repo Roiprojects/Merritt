@@ -2630,14 +2630,19 @@ img {
 
 /* 02. OUR APPROACH refinements */
 #our-approach {
-  background: linear-gradient(180deg, #f8fbff 0%, #edf4ff 100%);
+  background: #ffffff;
 }
 
 #our-approach .staffing-eyebrow {
-  font-size: 18px;
-  padding: 9px 22px;
-  letter-spacing: 0.12em;
-  margin-bottom: 14px;
+  background: none;
+  border: none;
+  border-radius: 0;
+  padding: 0;
+  font-size: 20px;
+  font-weight: 800;
+  color: #165bbe;
+  letter-spacing: 0.1em;
+  margin-bottom: 12px;
 }
 
 #our-approach .staffing-heading {
@@ -2652,6 +2657,21 @@ img {
 
 #our-approach .staffing-corner-logo:hover {
   transform: scale(1.04);
+}
+
+@keyframes phraseHighlightCycle {
+  0%, 100% {
+    color: #0d2d5e;
+    transform: translateY(0);
+  }
+  14%, 24% {
+    color: #165bbe;
+    transform: translateY(-2px);
+  }
+  36% {
+    color: #0d2d5e;
+    transform: translateY(0);
+  }
 }
 
 #our-approach .staffing-highlight-line {
@@ -2679,20 +2699,20 @@ img {
   display: inline-block;
   color: #0d2d5e;
   font-weight: 800;
-  animation: staffingSlideUp 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
+  animation: phraseHighlightCycle 4.8s ease-in-out infinite;
   transition: color 0.25s ease, transform 0.25s ease;
 }
 
 #our-approach .highlight-phrase:nth-child(1) {
-  animation-delay: 0.08s;
+  animation-delay: 0s;
 }
 
 #our-approach .highlight-phrase:nth-child(2) {
-  animation-delay: 0.24s;
+  animation-delay: 1.6s;
 }
 
 #our-approach .highlight-phrase:nth-child(3) {
-  animation-delay: 0.4s;
+  animation-delay: 3.2s;
 }
 
 #our-approach .highlight-phrase:hover {
@@ -2701,8 +2721,10 @@ img {
 }
 
 #our-approach .staffing-card {
-  background: linear-gradient(180deg, #f4f8ff 0%, #e9f2ff 100%);
-  border-color: #c5dbf8;
+  background: linear-gradient(155deg, #eaf2ff 0%, #d8e7fe 100%);
+  border: 1.5px solid #b8d3f8;
+  border-top: 4px solid #165bbe;
+  box-shadow: 0 14px 32px rgba(22, 91, 190, 0.1);
   transition:
     transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
     box-shadow 0.35s ease,
@@ -2712,14 +2734,14 @@ img {
 
 #our-approach .staffing-card:hover {
   transform: translateY(-6px);
-  background: linear-gradient(180deg, #ffffff 0%, #eef5ff 100%);
+  background: linear-gradient(155deg, #f2f7ff 0%, #e1eeff 100%);
   border-color: #165bbe;
-  box-shadow: 0 20px 40px rgba(22, 91, 190, 0.16);
+  box-shadow: 0 20px 42px rgba(22, 91, 190, 0.18);
 }
 
 #our-approach .staffing-card-num {
   background-color: #ffffff;
-  box-shadow: 0 4px 12px rgba(22, 91, 190, 0.1);
+  box-shadow: 0 4px 12px rgba(22, 91, 190, 0.12);
 }
 
 #our-approach .staffing-card-title {
