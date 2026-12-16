@@ -3161,22 +3161,28 @@ img {
     font-size: 13px;
     line-height: 1.35;
   }
+  .slide-leadership {
+    padding-top: 28px;
+    padding-bottom: 14px;
+  }
   .leadership-header {
-    margin-bottom: 8px;
+    margin-top: 6px;
+    margin-bottom: 16px;
   }
   .leadership-title {
-    font-size: 26px;
-    margin-bottom: 2px;
+    font-size: clamp(28px, 2.7vw, 38px);
+    margin-bottom: 6px;
   }
   .leadership-subtitle {
-    font-size: 14px;
+    font-size: clamp(15px, 1.25vw, 17.5px);
+    font-weight: 500;
   }
   .leadership-center-col {
-    gap: 16px;
+    gap: 14px;
     padding: 8px 18px;
   }
   .lead-stat-card {
-    padding: 20px 18px;
+    padding: 18px 16px;
     border-radius: 16px;
   }
   .lead-stat-num {
@@ -3195,8 +3201,8 @@ img {
     font-size: 18px;
   }
   .leadership-brain-img {
-    max-height: 205px;
-    max-width: 260px;
+    max-height: 185px;
+    max-width: 240px;
     mix-blend-mode: multiply;
   }
   .leadership-right-panel {
