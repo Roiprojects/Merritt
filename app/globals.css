@@ -3430,65 +3430,124 @@ img {
   letter-spacing: 0.03em;
 }
 
-/* 05. ENGAGEMENT MODELS — Single-viewport compact fit */
+/* 05. ENGAGEMENT MODELS — Full-width Wave Background + Rich Card Animations */
 #engagement-models.staffing-section {
-  padding: 16px 0 18px 0;
+  position: relative;
+  padding: 24px 0 28px 0;
+  background:
+    radial-gradient(ellipse 65% 45% at 95% 5%, rgba(186, 214, 252, 0.45) 0%, transparent 70%),
+    radial-gradient(ellipse 70% 50% at 10% 100%, rgba(147, 197, 253, 0.38) 0%, transparent 65%),
+    radial-gradient(ellipse 60% 45% at 88% 100%, rgba(186, 214, 252, 0.42) 0%, transparent 65%),
+    linear-gradient(180deg, #f4f8ff 0%, #eaf2fe 100%);
+  border-bottom: 1.5px solid #d5e5f9;
+  overflow: hidden;
+}
+
+#engagement-models.staffing-section::before {
+  content: '';
+  position: absolute;
+  left: -5%;
+  right: -5%;
+  bottom: -36px;
+  height: 110px;
+  background: linear-gradient(90deg, rgba(147, 197, 253, 0.28) 0%, rgba(219, 234, 254, 0.16) 50%, rgba(147, 197, 253, 0.3) 100%);
+  border-radius: 50% 50% 0 0 / 100% 100% 0 0;
+  pointer-events: none;
+}
+
+#engagement-models .staffing-container {
+  position: relative;
+  z-index: 2;
+  max-width: 100%;
+  padding: 0 3.2vw;
 }
 
 #engagement-models .staffing-section-header {
-  margin-bottom: 14px;
+  margin-bottom: 18px;
 }
 
 #engagement-models .staffing-eyebrow {
-  margin-bottom: 6px;
+  margin-bottom: 8px;
 }
 
 #engagement-models .staffing-heading {
-  font-size: clamp(24px, 2.3vw, 32px);
+  font-size: clamp(26px, 2.5vw, 35px);
   margin-bottom: 4px;
 }
 
 #engagement-models .staffing-subtitle {
-  font-size: 16px;
+  font-size: 16.5px;
   line-height: 1.4;
 }
 
 #engagement-models .staffing-corner-logo {
-  height: 60px;
+  height: 68px;
+  mix-blend-mode: multiply;
 }
 
 #engagement-models .staffing-cards-2 {
-  gap: 16px 20px;
+  gap: 18px 24px;
 }
 
 #engagement-models .staffing-model-card {
-  padding: 16px 20px;
+  position: relative;
+  background: rgba(255, 255, 255, 0.96);
+  border: 1.5px solid #cfe0f5;
+  border-top: 3.5px solid #165bbe;
+  border-radius: 16px;
+  padding: 18px 24px 20px 24px;
+  box-shadow: 0 12px 30px rgba(13, 45, 94, 0.08);
+  transition:
+    transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.35s ease,
+    border-color 0.35s ease,
+    background-color 0.35s ease;
+}
+
+#engagement-models .staffing-model-card:hover {
+  transform: translateY(-6px);
+  background: #ffffff;
+  border-color: #38bdf8;
+  border-top-color: #0d2d5e;
+  box-shadow: 0 22px 44px rgba(22, 91, 190, 0.16);
 }
 
 #engagement-models .staffing-model-header {
-  padding-bottom: 10px;
-  margin-bottom: 10px;
-  gap: 12px;
+  padding-bottom: 12px;
+  margin-bottom: 12px;
+  gap: 14px;
 }
 
 #engagement-models .staffing-model-num {
-  width: 38px;
-  height: 38px;
-  font-size: 18px;
+  width: 42px;
+  height: 42px;
+  font-size: 19px;
   border-radius: 10px;
+  transition: transform 0.3s ease, background-color 0.3s ease, color 0.3s ease;
+}
+
+#engagement-models .staffing-model-card:hover .staffing-model-num {
+  transform: scale(1.08);
+  background-color: #165bbe;
+  color: #ffffff;
 }
 
 #engagement-models .staffing-model-label {
-  font-size: 14px;
+  font-size: 15.5px;
 }
 
 #engagement-models .staffing-bullet-list {
-  gap: 5px;
+  gap: 7px;
 }
 
 #engagement-models .staffing-bullet-list li {
-  font-size: 14.5px;
-  line-height: 1.38;
+  font-size: 15.5px;
+  line-height: 1.42;
+  transition: transform 0.25s ease;
+}
+
+#engagement-models .staffing-model-card:hover .staffing-bullet-list li::before {
+  transform: scale(1.25);
 }
 
 .staffing-tap-grid {
