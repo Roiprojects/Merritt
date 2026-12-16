@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import TopHeader from '../components/TopHeader';
+import HiringOnboardingSection from '../components/HiringOnboardingSection';
 
 export const metadata = {
   title: 'Engineering Staffing — M.KONNEKT | Merritt Innovative Engineering',
@@ -116,77 +117,9 @@ export default function EngineeringStaffingPage() {
         </section>
 
         {/* ================================================================
-            03. HIRING & ONBOARDING
+            03. HIRING & ONBOARDING (17s Master Graphic)
             ================================================================ */}
-        <section className="staffing-section staffing-section-tint" id="hiring-onboarding">
-          <div className="staffing-container">
-            <div className="staffing-section-header reveal">
-              <div className="staffing-section-header-left">
-                <span className="staffing-eyebrow">HIRING &amp; ONBOARDING</span>
-                <h2 className="staffing-heading">Hiring and onboarding process</h2>
-                <p className="staffing-subtitle">
-                  A structured cycle to attract, assess, grow and train talent.
-                </p>
-              </div>
-              <img
-                src="/assets/staffing/image2.png"
-                alt="M.KONNEKT connecting the best"
-                className="staffing-corner-logo"
-              />
-            </div>
-
-            <div className="staffing-cards-4">
-              <article className="staffing-process-card reveal">
-                <div className="staffing-process-top">
-                  <span className="staffing-process-num">01</span>
-                  <span className="staffing-process-tag">ATTRACT</span>
-                </div>
-                <p className="staffing-card-text">
-                  Advertise on premier job boards and social channels. Partner
-                  with boutique recruitment agencies to find specialized talent.
-                </p>
-              </article>
-
-              <article className="staffing-process-card reveal reveal-delay-1">
-                <div className="staffing-process-top">
-                  <span className="staffing-process-num">02</span>
-                  <span className="staffing-process-tag">ASSESS</span>
-                </div>
-                <p className="staffing-card-text">
-                  Evaluate candidates through a comprehensive vetting process and
-                  relevant skill assessments.
-                </p>
-              </article>
-
-              <article className="staffing-process-card reveal reveal-delay-2">
-                <div className="staffing-process-top">
-                  <span className="staffing-process-num">03</span>
-                  <span className="staffing-process-tag">GROW</span>
-                </div>
-                <p className="staffing-card-text">
-                  Identify the capabilities and potential needed to support the
-                  team and the role.
-                </p>
-              </article>
-
-              <article className="staffing-process-card reveal reveal-delay-3">
-                <div className="staffing-process-top">
-                  <span className="staffing-process-num">04</span>
-                  <span className="staffing-process-tag">TRAIN</span>
-                </div>
-                <p className="staffing-card-text">
-                  Build technical capability through targeted upskilling and
-                  reskilling.
-                </p>
-              </article>
-            </div>
-
-            <div className="staffing-callout-banner reveal">
-              A workforce approach designed to support a positive, diverse and
-              capable team culture.
-            </div>
-          </div>
-        </section>
+        <HiringOnboardingSection />
 
         {/* ================================================================
             04. ASSESSMENT & TRAINING
