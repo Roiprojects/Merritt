@@ -57,6 +57,7 @@
 html {
   scroll-behavior: smooth;
   scroll-padding-top: 108px;
+  scroll-snap-type: y proximity;
   font-family: var(--font-body);
   color: var(--text-heading-navy);
   background-color: var(--bg-white);
@@ -2874,10 +2875,10 @@ img {
 }
 
 /* ==========================================================================
-   RESPONSIVE BREAKPOINTS (ULTRA-WIDE DESKTOPS, LAPTOPS, TABLETS & MOBILE)
+   RESPONSIVE BREAKPOINTS (GLOBAL DEVICE COMPATIBILITY)
    ========================================================================== */
-@media (min-width: 1800px) {
-  .slide-hero,
+@media (min-width: 1024px) {
+  .hero-section,
   .slide-who-we-are,
   .slide-solutions,
   .slide-how-we-work,
@@ -2886,8 +2887,49 @@ img {
   .slide-quality,
   .slide-contact,
   .slide-matrix-section {
-    padding-left: max(5.4vw, calc((100vw - 1600px) / 2));
-    padding-right: max(5.4vw, calc((100vw - 1600px) / 2));
+    min-height: calc(100vh - 108px);
+    min-height: calc(100dvh - 108px);
+    scroll-snap-align: start;
+    display: flex;
+    flex-direction: column;
+  }
+  .hero-section,
+  .slide-who-we-are {
+    justify-content: space-between;
+  }
+  .slide-solutions,
+  .slide-how-we-work,
+  .slide-outcomes,
+  .slide-leadership,
+  .slide-quality,
+  .slide-contact {
+    justify-content: center;
+    padding-top: clamp(24px, 4.2vh, 58px);
+    padding-bottom: clamp(24px, 4.2vh, 58px);
+  }
+  .slide-solutions .section-subtitle {
+    margin-bottom: clamp(18px, 2.8vh, 32px);
+  }
+  .solutions-middle-layout {
+    margin-bottom: clamp(20px, 3.2vh, 42px);
+  }
+  .solution-pill {
+    min-height: clamp(64px, 8.6vh, 84px);
+    padding: clamp(10px, 1.5vh, 18px) 16px;
+  }
+  .solutions-stats-banner {
+    padding: clamp(16px, 2.5vh, 30px) 28px;
+  }
+  .pillars-grid {
+    margin-top: clamp(18px, 2.8vh, 36px);
+    margin-bottom: clamp(20px, 3.2vh, 44px);
+  }
+  .pillar-card {
+    min-height: clamp(240px, 34vh, 340px);
+    padding: clamp(20px, 2.8vh, 32px) 22px;
+  }
+  .leadership-body-grid {
+    min-height: clamp(420px, 56vh, 560px);
   }
 }
 
@@ -3014,6 +3056,26 @@ img {
 }
 
 @media (max-width: 1100px) {
+  .hero-section,
+  .slide-who-we-are,
+  .slide-solutions,
+  .slide-how-we-work,
+  .slide-outcomes,
+  .slide-leadership,
+  .slide-quality,
+  .slide-contact,
+  .slide-matrix-section {
+    min-height: calc(100vh - 108px);
+    min-height: calc(100dvh - 108px);
+    scroll-snap-align: start;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+  .hero-section,
+  .slide-who-we-are {
+    justify-content: space-between;
+  }
   .solutions-middle-layout {
     max-width: 100%;
   }
@@ -3098,8 +3160,13 @@ img {
     font-size: 15px;
   }
   .hero-section {
-    min-height: auto;
+    min-height: calc(100vh - 88px);
+    min-height: calc(100dvh - 88px);
     padding: 28px 5vw 42px 5vw;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    scroll-snap-align: start;
   }
   .hero-main-grid {
     flex-direction: column;
@@ -3135,8 +3202,16 @@ img {
   .slide-quality,
   .slide-contact,
   .slide-matrix-section {
-    min-height: auto;
-    padding: 48px 5vw;
+    min-height: calc(100vh - 88px);
+    min-height: calc(100dvh - 88px);
+    padding: 40px 5vw;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    scroll-snap-align: start;
+  }
+  .slide-who-we-are {
+    justify-content: space-between;
   }
   .who-center-content,
   .solutions-pills-grid,
