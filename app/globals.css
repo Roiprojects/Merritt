@@ -139,7 +139,7 @@ img {
 .top-header {
   width: 100%;
   background: var(--bg-white);
-  height: 92px;
+  height: 108px;
   padding: 0 3.2vw;
   display: flex;
   align-items: center;
@@ -160,20 +160,20 @@ img {
 .brand-logos {
   display: flex;
   align-items: center;
-  justify-content: center;
-  width: 248px;
+  justify-content: flex-start;
+  width: auto;
   gap: 28px;
 }
 
 .logo-merritt {
-  height: 74px;
+  height: 94px;
   width: auto;
   object-fit: contain;
   transition: transform 0.25s ease;
 }
 
 .logo-concur {
-  height: 76px;
+  height: 90px;
   width: auto;
   object-fit: contain;
   transition: transform 0.25s ease;
@@ -3088,7 +3088,7 @@ img {
     gap: 12px;
   }
   .logo-merritt, .logo-concur {
-    height: 48px;
+    height: 64px;
   }
   .top-nav-links {
     gap: 18px;
