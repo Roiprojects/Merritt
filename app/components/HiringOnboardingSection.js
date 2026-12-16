@@ -40,6 +40,17 @@ export default function HiringOnboardingSection() {
               A structured cycle to attract, assess, grow and train talent.
             </p>
           </div>
+          <div className="hiring-3d-stage" aria-hidden="true">
+            <div className="hiring-3d-cube">
+              <span className="cube-face cube-front" />
+              <span className="cube-face cube-back" />
+              <span className="cube-face cube-right" />
+              <span className="cube-face cube-left" />
+              <span className="cube-face cube-top" />
+              <span className="cube-face cube-bottom" />
+            </div>
+            <div className="hiring-3d-ring" />
+          </div>
           <img
             src="/assets/staffing/image2.png"
             alt="M.KONNEKT connecting the best"
