@@ -3230,7 +3230,7 @@ img {
     font-weight: 500;
   }
   .leadership-center-col {
-    gap: 14px;
+    gap: 22px;
     padding: 8px 18px;
   }
   .lead-stat-card {
@@ -3253,8 +3253,8 @@ img {
     font-size: 18px;
   }
   .leadership-brain-img {
-    max-height: 180px;
-    max-width: 240px;
+    max-height: 235px;
+    max-width: 300px;
     mix-blend-mode: multiply;
   }
   .leadership-right-panel {
