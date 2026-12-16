@@ -349,17 +349,17 @@ export default function EngineeringStaffingPage() {
                   STAFFING SOLUTIONS &bull; RESOURCES ON TAP
                 </span>
                 <h2 className="staffing-heading">Resources on Tap</h2>
-                <p className="staffing-highlight-line">
+                <p className="staffing-highlight-line tap-highlight-line">
                   A responsive workforce, ready when your business needs it.
                 </p>
-                <p className="staffing-subtitle">
+                <p className="staffing-subtitle tap-body-copy">
                   As your trusted partner, we work with you to adapt and manage
                   your workforce to meet changing market and business
                   conditions. Together, we ensure your business is equipped for
                   anything.
                 </p>
-                <div style={{ marginTop: '28px' }}>
-                  <Link href="/contact" className="staffing-cta-primary">
+                <div className="tap-cta-wrap">
+                  <Link href="/contact" className="staffing-cta-primary tap-cta-btn">
                     LET&apos;S GROW TOGETHER &rarr;
                   </Link>
                 </div>
@@ -367,7 +367,7 @@ export default function EngineeringStaffingPage() {
 
               <div className="staffing-tap-visual reveal reveal-delay-1">
                 <img
-                  src="/assets/staffing/image3.png"
+                  src="/assets/staffing/resources-tap-hd.png?v=1"
                   alt="Resources on Tap — Responsive engineering workforce"
                   className="staffing-tap-img"
                 />
