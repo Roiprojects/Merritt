@@ -18,13 +18,7 @@ export default function EngineeringStaffingPage() {
             ================================================================ */}
         <section className="staffing-hero">
           <div className="staffing-container">
-            <div className="staffing-top-nav reveal">
-              <h1 className="staffing-hero-title" style={{ marginBottom: 0 }}>
-                M.KONNEKT{' '}
-                <span className="staffing-hero-subbrand">
-                  Engineering Staffing
-                </span>
-              </h1>
+            <div className="staffing-top-nav reveal" style={{ justifyContent: 'flex-end' }}>
               <Link href="/" className="es-back-link">
                 &larr; Back to Home
               </Link>
@@ -32,6 +26,13 @@ export default function EngineeringStaffingPage() {
 
             <div className="staffing-hero-grid">
               <div className="staffing-hero-copy reveal">
+                <h1 className="staffing-hero-title">
+                  M.KONNEKT{' '}
+                  <span className="staffing-hero-subbrand">
+                    Engineering Staffing
+                  </span>
+                </h1>
+
                 <ul className="staffing-hero-points">
                   <li>Connecting people with stellar companies</li>
                   <li>

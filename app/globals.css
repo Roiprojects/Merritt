@@ -2288,11 +2288,11 @@ img {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 36px;
-  align-items: start;
+  align-items: center;
 }
 
 .staffing-hero-copy {
-  padding-top: 6px;
+  padding-top: 0;
 }
 
 .staffing-hero-title {
