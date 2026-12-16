@@ -317,6 +317,25 @@ export default function EngineeringStaffingPage() {
               </article>
             </div>
           </div>
+          <svg
+            className="engagement-wave-bg"
+            viewBox="0 0 1440 130"
+            preserveAspectRatio="none"
+            aria-hidden="true"
+          >
+            <path
+              d="M0,48 C260,110 520,10 780,64 C1040,118 1260,26 1440,56 L1440,130 L0,130 Z"
+              fill="rgba(147, 197, 253, 0.36)"
+            />
+            <path
+              d="M0,78 C320,24 620,118 960,54 C1180,14 1330,68 1440,84 L1440,130 L0,130 Z"
+              fill="rgba(96, 165, 250, 0.28)"
+            />
+            <path
+              d="M0,98 C360,122 720,52 1080,94 C1240,112 1360,96 1440,88 L1440,130 L0,130 Z"
+              fill="rgba(22, 91, 190, 0.14)"
+            />
+          </svg>
         </section>
 
         {/* ================================================================
