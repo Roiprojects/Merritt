@@ -1188,13 +1188,25 @@ img {
 }
 
 .spotlight-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
   font-family: var(--font-heading);
   font-size: 12px;
   font-weight: 800;
   letter-spacing: 0.12em;
   text-transform: uppercase;
-  color: var(--text-white);
-  opacity: 0.9;
+  color: var(--blue-sky-stat);
+  opacity: 0.95;
+}
+
+.spotlight-num-unit {
+  font-size: 0.48em;
+  font-weight: 600;
+  color: var(--blue-sky-stat);
+  letter-spacing: 0.01em;
+  margin-left: 2px;
+  vertical-align: baseline;
 }
 
 .spotlight-stats-row {

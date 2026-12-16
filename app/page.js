@@ -460,20 +460,38 @@ export default function HomePage() {
               </div>
             </div>
 
-            {/* Right Unified Spotlight Card: 87 & 56 days side by side */}
+            {/* Right Unified Spotlight Card: 87 engineers & 57 days side by side */}
             <div className="outcomes-spotlight-card reveal reveal-delay-2">
-              <div className="spotlight-eyebrow">TALENT VELOCITY</div>
+              <div className="spotlight-eyebrow">
+                <svg
+                  width="14"
+                  height="14"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="2.2"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  aria-hidden="true"
+                >
+                  <circle cx="12" cy="12" r="10" />
+                  <polyline points="12 6 12 12 16 14" />
+                </svg>
+                <span>TALENT VELOCITY</span>
+              </div>
               <div className="spotlight-stats-row">
                 <div className="spotlight-stat-group">
-                  <div className="outcome-big-num">87</div>
+                  <div className="outcome-big-num">
+                    87 <span className="spotlight-num-unit">engineers</span>
+                  </div>
                   <div className="outcome-desc">
-                    Engineering talent ramp-up in
+                    Hired &amp; mobilized
                   </div>
                 </div>
                 <div className="spotlight-divider"></div>
                 <div className="spotlight-stat-group">
-                  <div className="outcome-big-num">56 days</div>
-                  <div className="outcome-desc">for single project</div>
+                  <div className="outcome-big-num">57 days</div>
+                  <div className="outcome-desc">Record time for single project</div>
                 </div>
               </div>
             </div>
