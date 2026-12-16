@@ -3193,6 +3193,93 @@ img {
   letter-spacing: 0.06em;
 }
 
+/* 04. ASSESSMENT & TRAINING — Single-viewport compact fit */
+#assessment-training.staffing-section {
+  padding: 16px 0 18px 0;
+}
+
+#assessment-training .staffing-section-header {
+  margin-bottom: 14px;
+}
+
+#assessment-training .staffing-eyebrow {
+  margin-bottom: 6px;
+}
+
+#assessment-training .staffing-heading {
+  font-size: clamp(24px, 2.3vw, 32px);
+  margin-bottom: 4px;
+}
+
+#assessment-training .staffing-subtitle {
+  font-size: 16px;
+  line-height: 1.4;
+}
+
+#assessment-training .staffing-corner-logo {
+  height: 60px;
+}
+
+#assessment-training .staffing-cards-2 {
+  gap: 18px;
+}
+
+#assessment-training .staffing-track-card {
+  padding: 16px 20px;
+}
+
+#assessment-training .staffing-track-header {
+  padding-bottom: 10px;
+  margin-bottom: 10px;
+}
+
+#assessment-training .staffing-track-badge {
+  margin-bottom: 6px;
+  padding: 4px 10px;
+  font-size: 11px;
+}
+
+#assessment-training .staffing-track-sub {
+  font-size: 19px;
+}
+
+#assessment-training .staffing-track-block + .staffing-track-block {
+  margin-top: 10px;
+  padding-top: 10px;
+}
+
+#assessment-training .staffing-track-block-title {
+  font-size: 16.5px;
+  margin-bottom: 4px;
+}
+
+#assessment-training .staffing-track-block-lead {
+  font-size: 14.5px;
+  margin-bottom: 6px;
+  line-height: 1.35;
+}
+
+#assessment-training .staffing-card-text {
+  font-size: 14.5px;
+  line-height: 1.42;
+}
+
+#assessment-training .staffing-bullet-list {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 5px 14px;
+}
+
+#assessment-training .staffing-bullet-list li {
+  font-size: 14px;
+  line-height: 1.35;
+}
+
+#assessment-training .staffing-outcome-strip {
+  margin-top: 14px;
+  padding: 12px 18px;
+}
+
 .staffing-model-header {
   display: flex;
   align-items: center;
