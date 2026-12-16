@@ -61,13 +61,13 @@ html {
   font-family: var(--font-body);
   color: var(--text-heading-navy);
   background-color: var(--bg-white);
-  overflow-x: hidden;
+  overflow-x: clip;
 }
 
 body {
   font-family: var(--font-body);
   background-color: var(--bg-white);
-  overflow-x: hidden;
+  overflow-x: clip;
   line-height: 1.5;
   -webkit-font-smoothing: antialiased;
 }
@@ -3006,37 +3006,51 @@ img {
     font-size: 15.5px;
   }
   .slide-outcomes {
-    min-height: auto;
-    padding: 56px 4vw;
+    padding: clamp(24px, 3.6vh, 48px) 4vw;
   }
   .outcomes-spotlight-img {
     width: 48%;
   }
   .slide-leadership {
-    min-height: auto;
-    padding: 52px 4vw;
+    padding: clamp(22px, 3vh, 42px) 4vw;
+  }
+  .leadership-header {
+    margin-bottom: 16px;
   }
   .leadership-body-grid {
     min-height: auto;
-    gap: 22px;
+    gap: 18px;
   }
   .leadership-right-panel {
-    margin-top: -165px;
-    padding: 175px 22px 32px 22px;
+    margin-top: -120px;
+    padding: 128px 20px 22px 20px;
   }
   .lead-stat-card {
-    padding: 24px 20px;
+    padding: 16px 18px;
   }
   .lead-stat-num {
-    font-size: clamp(34px, 3.2vw, 48px);
+    font-size: clamp(30px, 2.8vw, 42px);
+    margin-bottom: 4px;
   }
   .lead-stat-label {
-    font-size: clamp(15px, 1.25vw, 17.5px);
+    font-size: clamp(14px, 1.15vw, 16.5px);
   }
   .slide-quality,
   .slide-contact,
   .slide-matrix-section {
-    padding: 48px 4vw 56px 4vw;
+    padding: clamp(24px, 3.2vh, 44px) 4vw;
+  }
+  .contact-cards-stack {
+    gap: 16px;
+  }
+  .office-card {
+    padding: 18px 22px;
+  }
+  .office-country {
+    margin-bottom: 8px;
+  }
+  .office-address {
+    margin-bottom: 12px;
   }
   .staffing-container {
     padding: 0 3.5vw;
