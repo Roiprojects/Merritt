@@ -2759,31 +2759,14 @@ img {
 .hiring-header-band {
   position: relative;
   width: 100%;
-  background: linear-gradient(135deg, #eef6ff 0%, #e1efff 68%, #d2e5fc 100%);
-  padding: 34px 0 28px 0;
-  border-bottom: 1px solid #d5e5f9;
+  background: #ffffff;
+  padding: 36px 0 26px 0;
+  border-bottom: 1.5px solid #e5ecf6;
   overflow: hidden;
 }
 
 .hiring-folded-paper {
-  position: absolute;
-  top: 0;
-  right: 0;
-  width: 240px;
-  height: 150px;
-  background: linear-gradient(225deg, rgba(255, 255, 255, 0.72) 0%, rgba(190, 219, 254, 0.35) 55%, transparent 56%);
-  pointer-events: none;
-}
-
-.hiring-folded-paper::after {
-  content: '';
-  position: absolute;
-  top: 0;
-  right: 0;
-  width: 120px;
-  height: 85px;
-  background: linear-gradient(225deg, rgba(255, 255, 255, 0.85) 0%, rgba(219, 234, 254, 0.25) 100%);
-  clip-path: polygon(100% 0, 0 0, 100% 100%);
+  display: none;
 }
 
 .hiring-header-inner {
@@ -2799,6 +2782,8 @@ img {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
+  padding-left: 16px;
+  border-left: 3.5px solid #165bbe;
 }
 
 .hiring-eyebrow-label {
@@ -2975,108 +2960,101 @@ img {
   box-shadow: 0 10px 24px rgba(11, 37, 74, 0.14);
 }
 
-/* 17-Second Choreography Keyframes (100% = 17.0s) */
+/* One-Shot Choreography Keyframes (5.5s play-once on page open/refresh, then holds permanently) */
 @keyframes hiringCard1 {
-  0%, 2.94% { opacity: 0; }
-  4.41%, 98.5% { opacity: 1; }
-  100% { opacity: 0; }
+  0%, 9% { opacity: 0; }
+  14%, 100% { opacity: 1; }
 }
 
 @keyframes hiringArrow1 {
-  0%, 10.29% { clip-path: inset(0 100% 0 0); opacity: 1; }
-  13.24%, 98.5% { clip-path: inset(0 0 0 0); opacity: 1; }
-  100% { clip-path: inset(0 0 0 0); opacity: 0; }
+  0%, 31.8% { clip-path: inset(0 100% 0 0); opacity: 1; }
+  40.9%, 100% { clip-path: inset(0 0 0 0); opacity: 1; }
 }
 
 @keyframes hiringDot1 {
-  0%, 10.29% { left: 0; opacity: 0; }
-  10.8% { left: 2px; opacity: 1; }
-  12.6% { left: 26px; opacity: 1; }
-  13.24%, 100% { left: 28px; opacity: 0; }
+  0%, 31.8% { left: 0; opacity: 0; }
+  33.5% { left: 2px; opacity: 1; }
+  39% { left: 26px; opacity: 1; }
+  40.9%, 100% { left: 28px; opacity: 0; }
 }
 
 @keyframes hiringCard2 {
-  0%, 11.76% { opacity: 0; }
-  13.24%, 98.5% { opacity: 1; }
-  100% { opacity: 0; }
+  0%, 36.4% { opacity: 0; }
+  40.9%, 100% { opacity: 1; }
 }
 
 @keyframes hiringArrow2 {
-  0%, 19.12% { clip-path: inset(0 100% 0 0); opacity: 1; }
-  22.06%, 98.5% { clip-path: inset(0 0 0 0); opacity: 1; }
-  100% { clip-path: inset(0 0 0 0); opacity: 0; }
+  0%, 59.1% { clip-path: inset(0 100% 0 0); opacity: 1; }
+  68.2%, 100% { clip-path: inset(0 0 0 0); opacity: 1; }
 }
 
 @keyframes hiringDot2 {
-  0%, 19.12% { left: 0; opacity: 0; }
-  19.65% { left: 2px; opacity: 1; }
-  21.45% { left: 26px; opacity: 1; }
-  22.06%, 100% { left: 28px; opacity: 0; }
+  0%, 59.1% { left: 0; opacity: 0; }
+  60.8% { left: 2px; opacity: 1; }
+  66.3% { left: 26px; opacity: 1; }
+  68.2%, 100% { left: 28px; opacity: 0; }
 }
 
 @keyframes hiringCard3 {
-  0%, 20.59% { opacity: 0; }
-  22.06%, 98.5% { opacity: 1; }
-  100% { opacity: 0; }
+  0%, 63.6% { opacity: 0; }
+  68.2%, 100% { opacity: 1; }
 }
 
 @keyframes hiringArrow3 {
-  0%, 27.94% { clip-path: inset(0 100% 0 0); opacity: 1; }
-  30.88%, 98.5% { clip-path: inset(0 0 0 0); opacity: 1; }
-  100% { clip-path: inset(0 0 0 0); opacity: 0; }
+  0%, 86.4% { clip-path: inset(0 100% 0 0); opacity: 1; }
+  95.5%, 100% { clip-path: inset(0 0 0 0); opacity: 1; }
 }
 
 @keyframes hiringDot3 {
-  0%, 27.94% { left: 0; opacity: 0; }
-  28.45% { left: 2px; opacity: 1; }
-  30.25% { left: 26px; opacity: 1; }
-  30.88%, 100% { left: 28px; opacity: 0; }
+  0%, 86.4% { left: 0; opacity: 0; }
+  88.1% { left: 2px; opacity: 1; }
+  93.6% { left: 26px; opacity: 1; }
+  95.5%, 100% { left: 28px; opacity: 0; }
 }
 
 @keyframes hiringCard4 {
-  0%, 29.41% { opacity: 0; }
-  30.88%, 98.5% { opacity: 1; }
-  100% { opacity: 0; }
+  0%, 90.9% { opacity: 0; }
+  95.5%, 100% { opacity: 1; }
 }
 
 .hiring-master-section.hiring-active .hiring-card-attract {
-  animation: hiringCard1 17s linear infinite;
+  animation: hiringCard1 5.5s linear 1 forwards;
 }
 
 .hiring-master-section.hiring-active .hiring-arrow-1 .hiring-arrow-svg {
-  animation: hiringArrow1 17s linear infinite;
+  animation: hiringArrow1 5.5s linear 1 forwards;
 }
 
 .hiring-master-section.hiring-active .hiring-arrow-1 .hiring-live-dot {
-  animation: hiringDot1 17s linear infinite;
+  animation: hiringDot1 5.5s linear 1 forwards;
 }
 
 .hiring-master-section.hiring-active .hiring-card-assess {
-  animation: hiringCard2 17s linear infinite;
+  animation: hiringCard2 5.5s linear 1 forwards;
 }
 
 .hiring-master-section.hiring-active .hiring-arrow-2 .hiring-arrow-svg {
-  animation: hiringArrow2 17s linear infinite;
+  animation: hiringArrow2 5.5s linear 1 forwards;
 }
 
 .hiring-master-section.hiring-active .hiring-arrow-2 .hiring-live-dot {
-  animation: hiringDot2 17s linear infinite;
+  animation: hiringDot2 5.5s linear 1 forwards;
 }
 
 .hiring-master-section.hiring-active .hiring-card-grow {
-  animation: hiringCard3 17s linear infinite;
+  animation: hiringCard3 5.5s linear 1 forwards;
 }
 
 .hiring-master-section.hiring-active .hiring-arrow-3 .hiring-arrow-svg {
-  animation: hiringArrow3 17s linear infinite;
+  animation: hiringArrow3 5.5s linear 1 forwards;
 }
 
 .hiring-master-section.hiring-active .hiring-arrow-3 .hiring-live-dot {
-  animation: hiringDot3 17s linear infinite;
+  animation: hiringDot3 5.5s linear 1 forwards;
 }
 
 .hiring-master-section.hiring-active .hiring-card-train {
-  animation: hiringCard4 17s linear infinite;
+  animation: hiringCard4 5.5s linear 1 forwards;
 }
 
 @media (max-width: 1023px) {
