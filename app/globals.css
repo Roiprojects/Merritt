@@ -1046,22 +1046,7 @@ img {
 .quality-top-heading::before,
 .contact-main-title::before,
 .section-eyebrow::before {
-  content: '';
-  display: block;
-  width: 90px;
-  height: 4px;
-  background: linear-gradient(
-    90deg,
-    #0B48FF 0%,
-    #165BBE 35%,
-    #FFFFFF 50%,
-    #5BA4E2 65%,
-    #0B48FF 100%
-  );
-  background-size: 240% 100%;
-  border-radius: 4px;
-  margin-bottom: 14px;
-  animation: accentFlow 2.6s ease-in-out infinite alternate;
+  display: none;
 }
 
 .outcomes-title::before {
@@ -1425,18 +1410,18 @@ img {
 
 .lead-stat-num {
   font-family: var(--font-heavy);
-  font-size: clamp(42px, 4vw, 58px);
+  font-size: clamp(28px, 2.6vw, 38px);
   font-weight: 900;
   color: var(--blue-electric);
   line-height: 1.06;
-  margin-bottom: 12px;
+  margin-bottom: 8px;
 }
 
 .lead-stat-label {
-  font-size: clamp(17px, 1.4vw, 20px);
-  font-weight: 600;
+  font-size: clamp(13.5px, 1.1vw, 16px);
+  font-weight: 500;
   color: var(--text-heading-navy);
-  line-height: 1.42;
+  line-height: 1.4;
 }
 
 .lead-stat-span-center {
@@ -2955,55 +2940,74 @@ img {
     padding: 48px 4vw 52px 4vw;
   }
   .slide-solutions {
-    padding: 36px 4vw 48px 4vw;
+    padding: clamp(18px, 2.5vh, 32px) 4vw;
+  }
+  .slide-solutions .section-eyebrow {
+    font-size: clamp(28px, 2.8vw, 38px);
+    margin-bottom: 4px;
+  }
+  .slide-solutions .section-main-title {
+    font-size: clamp(26px, 2.7vw, 36px);
+    margin-bottom: 6px;
+  }
+  .slide-solutions .section-subtitle {
+    font-size: clamp(14.5px, 1.25vw, 17px);
+    margin-bottom: 16px;
   }
   .solutions-middle-layout {
     max-width: 60%;
-    margin-bottom: 32px;
+    margin-bottom: 18px;
   }
   .solutions-pills-grid {
-    gap: 12px 14px;
+    gap: 10px 12px;
   }
   .solution-pill {
-    padding: 14px 14px;
-    min-height: 74px;
+    padding: 10px 12px;
+    min-height: 60px;
     gap: 10px;
   }
   .pill-label {
-    font-size: 15.5px;
+    font-size: 14.5px;
   }
   .solutions-illustration {
     width: 38%;
   }
   .solutions-stats-banner {
-    padding: 22px 24px;
+    padding: 14px 20px;
   }
   .banner-stat-item {
-    padding: 6px 14px;
-    gap: 12px;
+    padding: 4px 12px;
+    gap: 10px;
+  }
+  .banner-stat-highlight {
+    font-size: clamp(24px, 2.2vw, 32px);
   }
   .banner-stat-text {
-    font-size: 15px;
+    font-size: 13.5px;
+    line-height: 1.3;
   }
   .slide-how-we-work {
-    padding: 52px 4vw 48px 4vw;
+    padding: clamp(18px, 2.5vh, 36px) 4vw;
   }
   .pillars-grid {
-    gap: 18px;
-    margin-top: 28px;
-    margin-bottom: 36px;
-  }
-  .pillar-card {
-    padding: 26px 20px;
-    min-height: 300px;
-  }
-  .pillar-heading {
-    font-size: 22px;
-    min-height: 48px;
+    gap: 16px;
+    margin-top: 16px;
     margin-bottom: 18px;
   }
+  .pillar-card {
+    padding: 18px 16px;
+    min-height: 230px;
+  }
+  .pillar-heading {
+    font-size: 19px;
+    min-height: auto;
+    margin-bottom: 12px;
+  }
+  .pillar-list {
+    gap: 10px;
+  }
   .pillar-list li {
-    font-size: 15.5px;
+    font-size: 14.5px;
   }
   .slide-outcomes {
     padding: clamp(24px, 3.6vh, 48px) 4vw;
@@ -3012,28 +3016,48 @@ img {
     width: 48%;
   }
   .slide-leadership {
-    padding: clamp(22px, 3vh, 42px) 4vw;
+    padding: clamp(18px, 2.4vh, 34px) 4vw;
   }
   .leadership-header {
-    margin-bottom: 16px;
+    margin-bottom: 12px;
+  }
+  .leadership-title {
+    font-size: clamp(26px, 2.5vw, 34px);
+    margin-bottom: 4px;
+  }
+  .leadership-subtitle {
+    font-size: clamp(14.5px, 1.2vw, 17px);
   }
   .leadership-body-grid {
     min-height: auto;
-    gap: 18px;
+    gap: 14px;
+  }
+  .leadership-center-col {
+    gap: 12px;
   }
   .leadership-right-panel {
-    margin-top: -120px;
-    padding: 128px 20px 22px 20px;
+    margin-top: -100px;
+    padding: 108px 18px 18px 18px;
+    gap: 10px;
   }
   .lead-stat-card {
-    padding: 16px 18px;
+    padding: 13px 15px;
   }
   .lead-stat-num {
-    font-size: clamp(30px, 2.8vw, 42px);
+    font-size: clamp(24px, 2.3vw, 34px);
     margin-bottom: 4px;
   }
   .lead-stat-label {
-    font-size: clamp(14px, 1.15vw, 16.5px);
+    font-size: clamp(13px, 1.05vw, 14.5px);
+  }
+  .leadership-right-panel .lead-stat-card {
+    padding: 10px 12px 12px 14px;
+  }
+  .leadership-right-panel .lead-stat-num {
+    font-size: clamp(22px, 2.1vw, 30px);
+  }
+  .leadership-right-panel .lead-stat-label {
+    font-size: clamp(12.5px, 1vw, 14px);
   }
   .slide-quality,
   .slide-contact,
