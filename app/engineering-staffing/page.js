@@ -367,7 +367,7 @@ export default function EngineeringStaffingPage() {
 
               <div className="staffing-tap-visual reveal reveal-delay-1">
                 <img
-                  src="/assets/staffing/resources-tap-hd.png?v=1"
+                  src="/assets/staffing/resources-tap-hd.png?v=2"
                   alt="Resources on Tap — Responsive engineering workforce"
                   className="staffing-tap-img"
                 />
