@@ -1091,16 +1091,16 @@ img {
   max-width: 740px;
   pointer-events: none;
   z-index: 1;
-  opacity: 0.95;
-  filter: drop-shadow(0 0 22px rgba(91, 164, 226, 0.25));
+  opacity: 0.24;
+  filter: drop-shadow(0 0 12px rgba(91, 164, 226, 0.1));
 }
 
 .outcomes-metrics-layout {
   position: relative;
   z-index: 2;
   display: grid;
-  grid-template-columns: 1.55fr 0.95fr;
-  gap: 44px;
+  grid-template-columns: 1.45fr 1.05fr;
+  gap: 36px;
   align-items: center;
   max-width: 100%;
 }
@@ -1140,7 +1140,7 @@ img {
 
 .outcome-big-num {
   font-family: var(--font-heavy);
-  font-size: clamp(36px, 3.4vw, 48px);
+  font-size: clamp(42px, 3.8vw, 54px);
   font-weight: 900;
   color: var(--text-white);
   line-height: 1.08;
@@ -1150,7 +1150,7 @@ img {
 }
 
 .outcome-desc {
-  font-size: clamp(14.5px, 1.25vw, 17.5px);
+  font-size: clamp(16px, 1.35vw, 19px);
   font-weight: 600;
   color: #C4E2FF;
   line-height: 1.42;
@@ -1217,14 +1217,14 @@ img {
 }
 
 .spotlight-stat-group .outcome-big-num {
-  font-size: clamp(26px, 2.3vw, 34px);
-  margin-bottom: 6px;
+  font-size: clamp(42px, 3.8vw, 54px);
+  margin-bottom: 10px;
   white-space: nowrap;
 }
 
 .spotlight-stat-group .outcome-desc {
-  font-size: clamp(12.5px, 1vw, 14.5px);
-  line-height: 1.38;
+  font-size: clamp(16px, 1.35vw, 19px);
+  line-height: 1.42;
 }
 
 .spotlight-divider {
