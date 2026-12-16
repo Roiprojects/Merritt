@@ -1091,8 +1091,8 @@ img {
   max-width: 740px;
   pointer-events: none;
   z-index: 1;
-  opacity: 0.95;
-  filter: drop-shadow(0 0 22px rgba(91, 164, 226, 0.25));
+  opacity: 0.65;
+  filter: contrast(0.88) drop-shadow(0 0 16px rgba(91, 164, 226, 0.16));
 }
 
 .outcomes-metrics-layout {
