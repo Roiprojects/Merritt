@@ -139,9 +139,7 @@ export default function HomePage() {
         <section className="slide-solutions" id="our-solutions">
           <div className="section-eyebrow reveal">Our solutions</div>
           <h2 className="section-main-title reveal reveal-delay-1">
-            Deep engineering expertise
-            <br />
-            and end-to-end capability.
+            Deep engineering expertise. End-to-end capability.
           </h2>
           <p className="section-subtitle reveal reveal-delay-2">
             Skillful end-to-end product engineering and engineering services
