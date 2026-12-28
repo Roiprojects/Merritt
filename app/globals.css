@@ -743,24 +743,24 @@ img {
 }
 
 .slide-solutions .section-subtitle {
-  font-size: clamp(18px, 1.55vw, 21px);
-  font-weight: 700;
+  font-size: clamp(17.5px, 1.5vw, 20.5px);
+  font-weight: 600;
   color: #050d1a;
-  line-height: 1.48;
-  max-width: 740px;
-  margin-bottom: 32px;
+  line-height: 1.52;
+  max-width: 720px;
+  margin-bottom: 34px;
 }
 
 .solutions-middle-layout {
   display: block;
   max-width: 57%;
-  margin-bottom: 42px;
+  margin-bottom: 40px;
 }
 
 .solutions-pills-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 16px 18px;
+  gap: 18px 20px;
 }
 
 .solution-pill {
@@ -3964,26 +3964,26 @@ img {
     padding: 48px 4vw 52px 1.4vw;
   }
   .slide-solutions {
-    padding: clamp(18px, 2.5vh, 32px) 4vw clamp(18px, 2.5vh, 32px) 1.4vw;
+    padding: clamp(22px, 3vh, 36px) 4vw clamp(22px, 3vh, 36px) 1.4vw;
   }
   .slide-solutions .section-eyebrow {
     font-size: clamp(17px, 1.45vw, 21px);
-    margin-bottom: 10px;
+    margin-bottom: 12px;
   }
   .slide-solutions .section-main-title {
     font-size: clamp(26px, 2.7vw, 36px);
-    margin-bottom: 6px;
+    margin-bottom: 12px;
   }
   .slide-solutions .section-subtitle {
-    font-size: clamp(14.5px, 1.25vw, 17px);
-    margin-bottom: 16px;
+    font-size: clamp(15px, 1.3vw, 17.5px);
+    margin-bottom: 24px;
   }
   .solutions-middle-layout {
     max-width: 60%;
-    margin-bottom: 18px;
+    margin-bottom: 28px;
   }
   .solutions-pills-grid {
-    gap: 10px 12px;
+    gap: 14px 16px;
   }
   .solution-pill {
     padding: 10px 12px;
