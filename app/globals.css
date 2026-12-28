@@ -3910,7 +3910,9 @@ img {
     justify-content: space-between;
   }
   .slide-solutions,
-  .slide-how-we-work,
+  .slide-how-we-work {
+    justify-content: space-between;
+  }
   .slide-outcomes,
   .slide-leadership,
   .slide-quality,
@@ -3919,38 +3921,46 @@ img {
     padding-top: clamp(24px, 4.2vh, 58px);
     padding-bottom: clamp(24px, 4.2vh, 58px);
   }
+  .slide-solutions {
+    padding: clamp(28px, 3.8vh, 46px) 4vw clamp(28px, 3.8vh, 46px) 1.4vw;
+  }
   .slide-solutions .section-subtitle {
-    margin-bottom: clamp(18px, 2.8vh, 32px);
+    margin-bottom: clamp(22px, 3.2vh, 36px);
   }
   .solutions-middle-layout {
-    margin-bottom: clamp(20px, 3.2vh, 42px);
+    margin-bottom: clamp(26px, 3.8vh, 46px);
   }
   .solution-pill {
-    min-height: clamp(64px, 8.6vh, 84px);
-    padding: clamp(10px, 1.5vh, 18px) 16px;
+    min-height: clamp(70px, 9.2vh, 88px);
+    padding: clamp(12px, 1.8vh, 20px) 18px;
   }
   .solutions-stats-banner {
-    padding: clamp(16px, 2.5vh, 30px) 28px;
+    padding: clamp(18px, 2.8vh, 30px) 28px;
+  }
+  .slide-how-we-work {
+    padding: clamp(32px, 4.4vh, 52px) 4.2vw;
   }
   .slide-how-we-work .section-eyebrow {
     font-size: clamp(17px, 1.45vw, 21px);
     margin-bottom: 10px;
   }
   .slide-how-we-work .section-main-title {
-    font-size: 26px;
-    margin-bottom: 4px;
-  }
-  .slide-how-we-work .section-subtitle {
-    font-size: 14px;
+    font-size: clamp(28px, 2.8vw, 38px);
     margin-bottom: 10px;
   }
+  .slide-how-we-work .section-subtitle {
+    font-size: clamp(15.5px, 1.28vw, 18.5px);
+    max-width: 1320px;
+    margin-bottom: 20px;
+  }
   .pillars-grid {
-    margin-top: clamp(18px, 2.8vh, 36px);
-    margin-bottom: clamp(20px, 3.2vh, 44px);
+    margin-top: auto;
+    margin-bottom: auto;
+    gap: 26px;
   }
   .pillar-card {
-    min-height: clamp(240px, 34vh, 340px);
-    padding: clamp(20px, 2.8vh, 32px) 22px;
+    min-height: clamp(290px, 40vh, 380px);
+    padding: clamp(26px, 3.4vh, 38px) 26px;
   }
   .leadership-body-grid {
     min-height: clamp(420px, 56vh, 560px);
@@ -3969,7 +3979,7 @@ img {
     padding: 48px 4vw 52px 1.4vw;
   }
   .slide-solutions {
-    padding: clamp(22px, 3vh, 36px) 4vw clamp(22px, 3vh, 36px) 1.4vw;
+    padding: clamp(28px, 3.8vh, 44px) 4vw clamp(28px, 3.8vh, 44px) 1.4vw;
   }
   .slide-solutions .section-eyebrow {
     font-size: clamp(17px, 1.45vw, 21px);
@@ -3977,18 +3987,18 @@ img {
   }
   .slide-solutions .section-main-title {
     font-size: clamp(26px, 2.7vw, 36px);
-    margin-bottom: 12px;
+    margin-bottom: 14px;
   }
   .slide-solutions .section-subtitle {
     font-size: clamp(15px, 1.3vw, 17.5px);
-    margin-bottom: 24px;
+    margin-bottom: 28px;
   }
   .solutions-middle-layout {
     max-width: 60%;
-    margin-bottom: 28px;
+    margin-bottom: 32px;
   }
   .solutions-pills-grid {
-    gap: 14px 16px;
+    gap: 16px 18px;
   }
   .solution-pill {
     padding: 10px 12px;
