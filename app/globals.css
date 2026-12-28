@@ -3927,8 +3927,8 @@ img {
     padding: clamp(16px, 2.5vh, 30px) 28px;
   }
   .slide-how-we-work .section-eyebrow {
-    font-size: 26px;
-    margin-bottom: 2px;
+    font-size: 18px;
+    margin-bottom: 6px;
   }
   .slide-how-we-work .section-main-title {
     font-size: 26px;
@@ -3966,8 +3966,8 @@ img {
     padding: clamp(18px, 2.5vh, 32px) 4vw;
   }
   .slide-solutions .section-eyebrow {
-    font-size: clamp(28px, 2.8vw, 38px);
-    margin-bottom: 4px;
+    font-size: 18px;
+    margin-bottom: 8px;
   }
   .slide-solutions .section-main-title {
     font-size: clamp(26px, 2.7vw, 36px);
@@ -4013,8 +4013,8 @@ img {
     padding: clamp(18px, 2.5vh, 36px) 4vw;
   }
   .slide-how-we-work .section-eyebrow {
-    font-size: 26px;
-    margin-bottom: 2px;
+    font-size: 18px;
+    margin-bottom: 6px;
   }
   .slide-how-we-work .section-main-title {
     font-size: 26px;
@@ -4164,8 +4164,8 @@ img {
     padding-bottom: 20px;
   }
   .slide-solutions .section-eyebrow {
-    font-size: 40px;
-    margin-bottom: 6px;
+    font-size: 18px;
+    margin-bottom: 8px;
   }
   .slide-solutions .section-main-title {
     font-size: 36px;
@@ -4207,8 +4207,8 @@ img {
     padding-bottom: 24px;
   }
   .slide-how-we-work .section-eyebrow {
-    font-size: 38px;
-    margin-bottom: 6px;
+    font-size: 18px;
+    margin-bottom: 8px;
   }
   .slide-how-we-work .section-main-title {
     font-size: 36px;
@@ -4473,8 +4473,8 @@ img {
     gap: 28px;
   }
   .slide-how-we-work .section-eyebrow {
-    font-size: 26px;
-    margin-bottom: 2px;
+    font-size: 18px;
+    margin-bottom: 6px;
   }
   .slide-how-we-work .section-main-title {
     font-size: 26px;
