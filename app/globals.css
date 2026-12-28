@@ -643,7 +643,7 @@ img {
   position: relative;
   width: 100%;
   background: linear-gradient(90deg, #ffffff 0%, #f8fbff 54%, #e9f2ff 100%);
-  padding: 30px 5.4vw 38px 5.4vw;
+  padding: 30px 5.4vw 38px 1.4vw;
   overflow: hidden;
 }
 
@@ -3963,7 +3963,7 @@ img {
     padding: 48px 4vw 52px 1.4vw;
   }
   .slide-solutions {
-    padding: clamp(18px, 2.5vh, 32px) 4vw;
+    padding: clamp(18px, 2.5vh, 32px) 4vw clamp(18px, 2.5vh, 32px) 1.4vw;
   }
   .slide-solutions .section-eyebrow {
     font-size: 18px;
