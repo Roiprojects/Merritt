@@ -51,19 +51,20 @@ export default function TopHeader() {
 
       <div className="top-nav-right">
         <nav className="top-nav-links" aria-label="Primary Top Navigation">
-          <Link
-            href="/careers"
-            className={pathname === '/careers' ? 'active' : ''}
-          >
-            Careers
-          </Link>
+          <Link href="/#leadership">Leadership</Link>
+          <Link href="/#who-we-are">Trailblazers</Link>
           <Link
             href="/contact"
             className={pathname === '/contact' ? 'active' : ''}
           >
             Connect
           </Link>
-          <Link href="/#who-we-are">Trailblazers</Link>
+          <Link
+            href="/careers"
+            className={pathname === '/careers' ? 'active' : ''}
+          >
+            Careers
+          </Link>
         </nav>
         <button
           type="button"

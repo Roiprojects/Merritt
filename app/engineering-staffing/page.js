@@ -50,8 +50,8 @@ export default function EngineeringStaffingPage() {
 
               <div className="staffing-hero-visual reveal reveal-delay-1">
                 <img
-                  src="/assets/staffing/image1.png"
-                  alt="M.KONNEKT connecting the best — Promise of Value: Quality, Speed, Cost, Innovation"
+                  src="/assets/staffing/image2.png?v=2"
+                  alt="M.KONNEKT connecting the best"
                   className="staffing-hero-img"
                 />
               </div>
@@ -73,9 +73,11 @@ export default function EngineeringStaffingPage() {
                   rigorous candidate assessment process.
                 </p>
                 <p className="staffing-highlight-line">
-                  <span className="highlight-phrase">THE RIGHT PEOPLE.</span>
-                  <span className="highlight-phrase">THE RIGHT SKILLS.</span>
-                  <span className="highlight-phrase">THE RIGHT FIT.</span>
+                  <span className="highlight-phrase">THE RIGHT PEOPLE</span>
+                  <span className="highlight-sep" aria-hidden="true">|</span>
+                  <span className="highlight-phrase">THE RIGHT SKILLS</span>
+                  <span className="highlight-sep" aria-hidden="true">|</span>
+                  <span className="highlight-phrase">THE RIGHT FIT</span>
                 </p>
               </div>
               <img

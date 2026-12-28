@@ -115,11 +115,9 @@ export default function HomePage() {
 
           <div className="who-center-content">
             <h2 className="who-serif-heading reveal reveal-delay-1">
-              A Global
+              A global engineering
               <br />
-              Engineering solutions
-              <br />
-              Company
+              solutions company
             </h2>
             <div className="who-right-description reveal reveal-delay-2">
               <p>
@@ -131,7 +129,7 @@ export default function HomePage() {
           </div>
 
           <div className="who-bottom-tagline reveal reveal-delay-3">
-            Creating Exceptional Engineering Experiences
+            Creating exceptional engineering experiences
           </div>
         </section>
 
@@ -139,11 +137,9 @@ export default function HomePage() {
             SLIDE 3: OUR SOLUTIONS — DEEP ENGINEERING EXPERTISE
             ==================================================================== */}
         <section className="slide-solutions" id="our-solutions">
-          <div className="section-eyebrow reveal">OUR SOLUTIONS</div>
+          <div className="section-eyebrow reveal">Our solutions</div>
           <h2 className="section-main-title reveal reveal-delay-1">
-            Deep engineering expertise.
-            <br />
-            End-to-end capability.
+            Deep engineering expertise and end-to-end capability.
           </h2>
           <p className="section-subtitle reveal reveal-delay-2">
             Skillful end-to-end product engineering and engineering services
@@ -340,7 +336,7 @@ export default function HomePage() {
             className="section-eyebrow reveal"
             style={{ color: '#1C5BBE' }}
           >
-            HOW WE WORK
+            How we work
           </div>
           <h2
             className="section-main-title reveal reveal-delay-1"
@@ -455,7 +451,9 @@ export default function HomePage() {
               <div className="outcome-stat-block reveal reveal-delay-2">
                 <div className="outcome-big-num">&gt;45%</div>
                 <div className="outcome-desc">
-                  TCO savings in engineering services for global clients
+                  TCO savings in engineering services
+                  <br />
+                  for global clients
                 </div>
               </div>
             </div>
@@ -491,7 +489,11 @@ export default function HomePage() {
                 <div className="spotlight-divider"></div>
                 <div className="spotlight-stat-group">
                   <div className="outcome-big-num">57 days</div>
-                  <div className="outcome-desc">Record time for single project</div>
+                  <div className="outcome-desc">
+                    Record time for
+                    <br />
+                    single project
+                  </div>
                 </div>
               </div>
             </div>
@@ -661,7 +663,7 @@ export default function HomePage() {
             {/* Right Side: Certifications & Processes + Metallic Q + List */}
             <div className="certifications-col reveal reveal-delay-2">
               <h3 className="certifications-heading">
-                CERTIFICATIONS &amp; PROCESSES
+                Certifications &amp; Processes
               </h3>
               <img
                 src="/assets/image11.png?v=2"
@@ -701,8 +703,7 @@ export default function HomePage() {
                 <div className="office-address">
                   277, 4th Main Rd, Ganapathy Nagar,
                   <br />
-                  Peenya Industrial Area Phase VI Peenya, Bengaluru, Karnataka
-                  560 058
+                  Peenya Industrial Area Phase VI, Bengaluru, Karnataka 560 058
                 </div>
                 <div className="office-detail-row">
                   <span className="office-detail-label">EMAIL</span>
