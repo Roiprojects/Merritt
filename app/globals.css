@@ -532,7 +532,7 @@ img {
   min-height: calc(100vh - 92px);
   background-color: #020814;
   color: var(--text-white);
-  padding: 44px 4.2vw 52px 4.2vw;
+  padding: 44px 4.2vw 52px 1.4vw;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
@@ -3960,7 +3960,7 @@ img {
   }
   .slide-who-we-are {
     min-height: calc(100vh - 92px);
-    padding: 48px 4vw 52px 4vw;
+    padding: 48px 4vw 52px 1.4vw;
   }
   .slide-solutions {
     padding: clamp(18px, 2.5vh, 32px) 4vw;
