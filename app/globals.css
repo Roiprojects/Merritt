@@ -293,7 +293,7 @@ img {
   position: relative;
   width: 100%;
   min-height: calc(100vh - 92px);
-  background-image: url('/assets/image2.png');
+  background-image: url('/assets/hero-grader.jpg');
   background-size: cover;
   background-position: center center;
   background-repeat: no-repeat;
@@ -463,8 +463,8 @@ img {
 /* Right Headline "Be a trailblazer" */
 .hero-headline-box {
   margin-top: 64px;
-  margin-right: 1.5vw;
-  text-align: right;
+  margin-right: 10vw;
+  text-align: left;
   max-width: 820px;
 }
 
