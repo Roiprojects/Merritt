@@ -655,6 +655,7 @@ img {
 .slide-solutions .section-eyebrow {
   position: relative;
   display: inline-block;
+  font-family: 'Playfair Display', Georgia, serif;
   font-size: clamp(17px, 1.45vw, 21px);
   font-weight: 700;
   letter-spacing: 0.02em;
@@ -3966,8 +3967,8 @@ img {
     padding: clamp(18px, 2.5vh, 32px) 4vw clamp(18px, 2.5vh, 32px) 1.4vw;
   }
   .slide-solutions .section-eyebrow {
-    font-size: 18px;
-    margin-bottom: 8px;
+    font-size: clamp(17px, 1.45vw, 21px);
+    margin-bottom: 10px;
   }
   .slide-solutions .section-main-title {
     font-size: clamp(26px, 2.7vw, 36px);
@@ -4164,8 +4165,8 @@ img {
     padding-bottom: 20px;
   }
   .slide-solutions .section-eyebrow {
-    font-size: 18px;
-    margin-bottom: 8px;
+    font-size: clamp(17px, 1.45vw, 21px);
+    margin-bottom: 10px;
   }
   .slide-solutions .section-main-title {
     font-size: 36px;
