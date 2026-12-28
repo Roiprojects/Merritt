@@ -142,7 +142,7 @@ img {
   width: 100%;
   background: var(--bg-white);
   height: 92px;
-  padding: 0 3.2vw;
+  padding: 0 3.2vw 0 1.4vw;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -162,8 +162,8 @@ img {
 .brand-logos {
   display: flex;
   align-items: center;
-  justify-content: center;
-  width: 248px;
+  justify-content: flex-start;
+  width: auto;
   gap: 28px;
 }
 

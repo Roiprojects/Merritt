@@ -42,7 +42,7 @@ export default function TopHeader() {
       <div className="brand-logos">
         <Link href="/" aria-label="Merritt Innovative Engineering">
           <img
-            src="/assets/image4.png"
+            src="/assets/image4.png?v=2"
             alt="Merritt Innovative Engineering"
             className="logo-merritt"
           />
