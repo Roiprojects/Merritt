@@ -463,19 +463,21 @@ img {
 /* Right Headline "Be a trailblazer" */
 .hero-headline-box {
   margin-top: 64px;
-  margin-right: 12.5vw;
-  text-align: left;
-  max-width: 780px;
+  margin-right: 1.5vw;
+  text-align: right;
+  max-width: none;
 }
 
 .hero-headline {
-  font-family: 'Space Grotesk', 'Outfit', sans-serif;
-  font-size: clamp(46px, 5.8vw, 82px);
-  font-weight: 700;
+  font-family: 'Orbitron', 'Space Grotesk', sans-serif;
+  font-size: clamp(42px, 5vw, 72px);
+  font-weight: 800;
   color: var(--text-white);
-  letter-spacing: -0.025em;
-  line-height: 1.06;
-  text-shadow: 0 4px 28px rgba(0, 0, 0, 0.36);
+  letter-spacing: 0.08em;
+  line-height: 1.08;
+  text-shadow:
+    0 4px 28px rgba(0, 0, 0, 0.38),
+    2px 2px 0 rgba(7, 29, 67, 0.32);
 }
 
 @keyframes slideInFromLeft {
