@@ -561,8 +561,11 @@ img {
 .who-top-label {
   position: relative;
   display: inline-block;
+  font-family: 'Plus Jakarta Sans', var(--font-sans);
   font-size: clamp(17px, 1.45vw, 21px);
   font-weight: 700;
+  line-height: 1.25;
+  text-transform: lowercase;
   color: var(--text-white);
   letter-spacing: 0.02em;
   padding-bottom: 8px;
@@ -655,11 +658,12 @@ img {
 .slide-solutions .section-eyebrow {
   position: relative;
   display: inline-block;
-  font-family: 'Playfair Display', Georgia, serif;
+  font-family: 'Plus Jakarta Sans', var(--font-sans);
   font-size: clamp(17px, 1.45vw, 21px);
   font-weight: 700;
+  line-height: 1.25;
   letter-spacing: 0.02em;
-  text-transform: none;
+  text-transform: lowercase;
   color: var(--blue-primary);
   padding-bottom: 8px;
   margin-bottom: 14px;
@@ -704,11 +708,12 @@ img {
 .section-eyebrow {
   position: relative;
   display: inline-block;
-  font-family: var(--font-heading);
+  font-family: 'Plus Jakarta Sans', var(--font-sans);
   font-size: clamp(17px, 1.45vw, 21px);
   font-weight: 700;
+  line-height: 1.25;
   letter-spacing: 0.02em;
-  text-transform: none;
+  text-transform: lowercase;
   color: var(--blue-primary);
   padding-bottom: 8px;
   margin-bottom: 14px;
@@ -3928,8 +3933,8 @@ img {
     padding: clamp(16px, 2.5vh, 30px) 28px;
   }
   .slide-how-we-work .section-eyebrow {
-    font-size: 18px;
-    margin-bottom: 6px;
+    font-size: clamp(17px, 1.45vw, 21px);
+    margin-bottom: 10px;
   }
   .slide-how-we-work .section-main-title {
     font-size: 26px;
@@ -4014,8 +4019,8 @@ img {
     padding: clamp(18px, 2.5vh, 36px) 4vw;
   }
   .slide-how-we-work .section-eyebrow {
-    font-size: 18px;
-    margin-bottom: 6px;
+    font-size: clamp(17px, 1.45vw, 21px);
+    margin-bottom: 10px;
   }
   .slide-how-we-work .section-main-title {
     font-size: 26px;
@@ -4208,8 +4213,8 @@ img {
     padding-bottom: 24px;
   }
   .slide-how-we-work .section-eyebrow {
-    font-size: 18px;
-    margin-bottom: 8px;
+    font-size: clamp(17px, 1.45vw, 21px);
+    margin-bottom: 10px;
   }
   .slide-how-we-work .section-main-title {
     font-size: 36px;
@@ -4474,8 +4479,8 @@ img {
     gap: 28px;
   }
   .slide-how-we-work .section-eyebrow {
-    font-size: 18px;
-    margin-bottom: 6px;
+    font-size: clamp(17px, 1.45vw, 21px);
+    margin-bottom: 10px;
   }
   .slide-how-we-work .section-main-title {
     font-size: 26px;
