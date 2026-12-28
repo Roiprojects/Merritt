@@ -111,7 +111,7 @@ export default function HomePage() {
             SLIDE 2: WHO ARE WE — A GLOBAL ENGINEERING SOLUTIONS COMPANY
             ==================================================================== */}
         <section className="slide-who-we-are" id="who-we-are">
-          <div className="who-top-label reveal">Who are we</div>
+          <div className="who-top-label reveal">Who we are</div>
 
           <div className="who-center-content">
             <h2 className="who-serif-heading reveal reveal-delay-1">
