@@ -586,7 +586,7 @@ img {
   flex-direction: column;
   align-items: flex-start;
   gap: 24px;
-  margin: auto 0;
+  margin: 26px 0 auto 0;
   padding: 0;
   max-width: 780px;
 }
