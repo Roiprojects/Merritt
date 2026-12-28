@@ -155,7 +155,7 @@ export default function HomePage() {
                 <span className="pill-label">
                   Mechanical
                   <br />
-                  Products
+                  products
                 </span>
                 <span className="pill-icon" aria-hidden="true">
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
@@ -185,7 +185,7 @@ export default function HomePage() {
                 <span className="pill-label">
                   Material
                   <br />
-                  Handling
+                  handling
                 </span>
                 <span className="pill-icon" aria-hidden="true">
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
@@ -219,7 +219,7 @@ export default function HomePage() {
                 <span className="pill-label">
                   Structural
                   <br />
-                  Engineering
+                  engineering
                 </span>
                 <span className="pill-icon" aria-hidden="true">
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
@@ -250,7 +250,7 @@ export default function HomePage() {
                 <span className="pill-label">
                   Embedded
                   <br />
-                  Systems
+                  systems
                 </span>
                 <span className="pill-icon" aria-hidden="true">
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
@@ -265,7 +265,7 @@ export default function HomePage() {
                 <span className="pill-label">
                   AI &amp;
                   <br />
-                  Deep Learning
+                  deep learning
                 </span>
                 <span className="pill-icon" aria-hidden="true">
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
@@ -280,7 +280,7 @@ export default function HomePage() {
                 <span className="pill-label">
                   IoT
                   <br />
-                  Image processing
+                  image processing
                 </span>
                 <span className="pill-icon" aria-hidden="true">
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
@@ -614,7 +614,7 @@ export default function HomePage() {
             ==================================================================== */}
         <section className="slide-quality" id="quality-and-learning">
           <h2 className="quality-top-heading reveal">
-            Committed to Quality and Learning
+            Committed to quality and learning
           </h2>
 
           <div className="quality-main-grid">
@@ -663,7 +663,7 @@ export default function HomePage() {
             {/* Right Side: Certifications & Processes + Metallic Q + List */}
             <div className="certifications-col reveal reveal-delay-2">
               <h3 className="certifications-heading">
-                Certifications &amp; Processes
+                Certifications &amp; processes
               </h3>
               <img
                 src="/assets/image11.png?v=2"
@@ -674,7 +674,7 @@ export default function HomePage() {
                 <li>ISO 9001 and ISO 27000 certified</li>
                 <li>Customer-specific product development process</li>
                 <li>In-house product engineering and NPI processes</li>
-                <li>Continuous Improvement: PDCA Cycles</li>
+                <li>Continuous improvement: PDCA cycles</li>
               </ul>
             </div>
           </div>

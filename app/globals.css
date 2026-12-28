@@ -685,7 +685,7 @@ img {
 }
 
 .slide-solutions .section-main-title {
-  font-family: 'Poppins', 'Outfit', sans-serif;
+  font-family: var(--font-heading);
   font-size: clamp(22px, 2.15vw, 31px);
   font-weight: 800;
   letter-spacing: -0.02em;
@@ -703,7 +703,7 @@ img {
 
 .slide-solutions .section-subtitle,
 .slide-solutions .banner-stat-text {
-  font-family: 'DM Sans', var(--font-body);
+  font-family: var(--font-body);
 }
 
 .section-eyebrow {
@@ -1148,7 +1148,7 @@ img {
 .outcomes-title {
   position: relative;
   z-index: 2;
-  font-family: 'Space Grotesk', var(--font-heading);
+  font-family: var(--font-heading);
   font-size: clamp(32px, 3.2vw, 44px);
   font-weight: 700;
   letter-spacing: -0.015em;
@@ -1159,7 +1159,7 @@ img {
 .outcomes-subtitle {
   position: relative;
   z-index: 2;
-  font-family: 'DM Sans', var(--font-body);
+  font-family: var(--font-body);
   font-size: clamp(18px, 1.65vw, 23px);
   font-weight: 400;
   color: rgba(255, 255, 255, 0.9);
@@ -1789,7 +1789,7 @@ img {
 }
 
 .office-country {
-  font-family: Arial, sans-serif;
+  font-family: var(--font-heading);
   font-size: 30px;
   font-weight: 800;
   color: var(--blue-india-usa);
